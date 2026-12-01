@@ -1,0 +1,148 @@
+{
+  "version": "0.9.60.7",
+  "scope": "single shared global header + premium mobile parchment aesthetics",
+  "source": "v0.9.60.6 current project code",
+  "test_data": "headless Chromium with preview fixture; not live NOVEL",
+  "viewport_results": [
+    {
+      "viewport": 360,
+      "routes": 10,
+      "header_xywh": [
+        1,
+        0,
+        358,
+        60
+      ],
+      "brand_xywh": [
+        13.59375,
+        0,
+        268.484375,
+        59
+      ],
+      "page_errors": [],
+      "horizontal_overflow": false,
+      "mobile_scroll": true
+    },
+    {
+      "viewport": 390,
+      "routes": 10,
+      "header_xywh": [
+        1,
+        0,
+        388,
+        60
+      ],
+      "brand_xywh": [
+        14.640625,
+        0,
+        296.390625,
+        59
+      ],
+      "page_errors": [],
+      "horizontal_overflow": false,
+      "mobile_scroll": true
+    },
+    {
+      "viewport": 430,
+      "routes": 10,
+      "header_xywh": [
+        1,
+        0,
+        428,
+        60
+      ],
+      "brand_xywh": [
+        16.046875,
+        0,
+        319.53125,
+        59
+      ],
+      "page_errors": [],
+      "horizontal_overflow": false,
+      "mobile_scroll": true
+    },
+    {
+      "viewport": 1024,
+      "routes": 10,
+      "header_xywh": [
+        1,
+        0,
+        1007,
+        60
+      ],
+      "brand_xywh": [
+        23,
+        0,
+        871.203125,
+        59
+      ],
+      "page_errors": [],
+      "horizontal_overflow": false,
+      "mobile_scroll": false
+    },
+    {
+      "viewport": 1440,
+      "routes": 10,
+      "header_xywh": [
+        1,
+        0,
+        1423,
+        64
+      ],
+      "brand_xywh": [
+        31.953125,
+        0,
+        138.390625,
+        63
+      ],
+      "page_errors": [],
+      "horizontal_overflow": false,
+      "mobile_scroll": false
+    },
+    {
+      "viewport": 1920,
+      "routes": 10,
+      "header_xywh": [
+        1,
+        0,
+        1903,
+        64
+      ],
+      "brand_xywh": [
+        39,
+        0,
+        138.390625,
+        63
+      ],
+      "page_errors": [],
+      "horizontal_overflow": false,
+      "mobile_scroll": false
+    }
+  ],
+  "assertions": [
+    "same x/y/width/height and brand x/y/width/height across 9 routes and reader",
+    "header sticky after page scroll",
+    "mobile overlay menu does not resize header",
+    "reader header visible on all devices",
+    "mobile parchment remains continuous with progress and bookmark",
+    "desktop dual-page book unaffected",
+    "0 JavaScript page errors and 0 horizontal overflow"
+  ],
+  "assets_unmodified": 107,
+  "limitations": [
+    "real NOVEL production content not synced",
+    "no physical iOS Safari test",
+    "official design final user approval pending"
+  ],
+  "independent_static_publishing": {
+    "source": "publishing/index.html",
+    "tested_viewports": [
+      390,
+      1440
+    ],
+    "routes_per_viewport": 7,
+    "header_dimensions_stable": true,
+    "errors": 0,
+    "result": "passed; common header geometry matches interactive app"
+  }
+}

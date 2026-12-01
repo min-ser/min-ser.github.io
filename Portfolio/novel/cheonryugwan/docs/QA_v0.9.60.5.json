@@ -1,0 +1,83 @@
+{
+  "version": "v0.9.60.5",
+  "tested_at": "2026-11-25",
+  "browser": "Headless Chromium",
+  "test_data": "Standalone preview demonstration content only, never operating manuscript",
+  "viewports": [
+    {
+      "width": 1440,
+      "reader_pages": 19,
+      "first_progress": "2 / 38쪽",
+      "after_jump": "4 / 38쪽",
+      "bookmark_jump": true,
+      "chapter_change": true,
+      "world_filter": true,
+      "world_search_reset": true,
+      "overflow": {
+        "scroll": 1440,
+        "client": 1440
+      },
+      "js_errors": []
+    },
+    {
+      "width": 390,
+      "reader_pages": 37,
+      "first_progress": "1 / 37쪽",
+      "after_jump": "2 / 37쪽",
+      "bookmark_jump": true,
+      "chapter_change": true,
+      "world_filter": true,
+      "world_search_reset": true,
+      "overflow": {
+        "scroll": 390,
+        "client": 390
+      },
+      "js_errors": []
+    },
+    {
+      "width": 360,
+      "reader_pages": 55,
+      "first_progress": "1 / 55쪽",
+      "after_jump": "2 / 55쪽",
+      "bookmark_jump": true,
+      "chapter_change": true,
+      "world_filter": true,
+      "world_search_reset": true,
+      "overflow": {
+        "scroll": 360,
+        "client": 360
+      },
+      "js_errors": []
+    },
+    {
+      "width": 430,
+      "reader_pages": 37,
+      "first_progress": "1 / 37쪽",
+      "after_jump": "2 / 37쪽",
+      "bookmark_jump": true,
+      "chapter_change": true,
+      "world_filter": true,
+      "world_search_reset": true,
+      "overflow": {
+        "scroll": 430,
+        "client": 430
+      },
+      "js_errors": []
+    },
+    {
+      "width": 1920,
+      "reader_pages": 19,
+      "first_progress": "2 / 37쪽",
+      "after_jump": "4 / 37쪽",
+      "bookmark_jump": true,
+      "chapter_change": true,
+      "world_filter": true,
+      "world_search_reset": true,
+      "overflow": {
+        "scroll": 1920,
+        "client": 1920
+      },
+      "js_errors": []
+    }
+  ]
+}

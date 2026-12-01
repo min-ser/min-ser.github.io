@@ -1,0 +1,53 @@
+/* v0.9.60.3 — visible and accessible return paths for canonical documents. */
+body[data-scene="canon"] .canon-page-actions,
+body[data-scene="canon"] .canon-page-bottom,
+body[data-scene="reader"] .doc-reader-nav,
+body[data-scene="reader"] .doc-reader-footer {
+ display:flex;align-items:center;flex-wrap:wrap;gap:10px;
+ padding:12px clamp(14px,2.2vw,28px);border:1px solid #b68e53;
+ background:linear-gradient(115deg,#121d2c,#2b2421);color:#edce98;
+ box-shadow:0 7px 22px #05080db5;
+}
+body[data-scene="canon"] .canon-page-actions,
+body[data-scene="reader"] .doc-reader-nav {position:relative;z-index:7;margin:14px auto 18px;max-width:1280px}
+body[data-scene="canon"] .canon-page-bottom {max-width:1280px;margin:18px auto 0;justify-content:space-between}
+body[data-scene="reader"] .doc-reader-nav {position:sticky;top:0;z-index:35;max-width:960px;margin-bottom:18px;}
+body[data-scene="reader"] .doc-reader-footer {margin-top:28px;justify-content:center}
+body[data-scene="canon"] .canon-page-actions span {flex:1;min-width:150px;color:#bea47c;font-size:13px;text-align:center}
+body[data-scene="canon"] .canon-page-actions button,
+body[data-scene="canon"] .canon-page-bottom button,
+body[data-scene="reader"] .doc-reader-nav button,
+body[data-scene="reader"] .doc-reader-footer button {
+ min-height:44px;appearance:none;cursor:pointer;border:1px solid #bc9863;
+ background:#32271f;color:#f1dbb2;padding:10px 15px;font:inherit;font-size:14px;
+}
+body[data-scene="reader"] .doc-return-primary {background:#a17643!important;color:#1c1713!important;font-weight:700!important}
+body[data-scene="canon"] .canon-page-actions button:hover,
+body[data-scene="canon"] .canon-page-bottom button:hover,
+body[data-scene="reader"] .doc-reader-nav button:hover,
+body[data-scene="reader"] .doc-reader-footer button:hover {border-color:#f0d6a0;background:#5e442c}
+body[data-scene="canon"] .canon-page-actions button:focus-visible,
+body[data-scene="canon"] .canon-page-bottom button:focus-visible,
+body[data-scene="reader"] .doc-reader-nav button:focus-visible,
+body[data-scene="reader"] .doc-reader-footer button:focus-visible {outline:3px solid #fbe2a8;outline-offset:3px}
+body[data-scene="reader"] .canon-document-page {min-height:100vh}
+body[data-scene="reader"] .canon-document-page .archive-reader {max-width:960px;margin:0 auto}
+body[data-scene="reader"] .canon-document-page .archive-reader article {min-height:35vh}
+/* Long chapter titles use a compact horizontal stacked layout rather than broken vertical syllables. */
+body.reading-mode .book-cover-face .cover-book-title {writing-mode:horizontal-tb!important;text-orientation:mixed!important;
+ width:min(80%,440px)!important;max-width:80%!important;max-height:34%!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+ gap:clamp(6px,1.6vh,15px)!important;letter-spacing:normal!important;
+ overflow-wrap:break-word!important;word-break:keep-all!important;line-height:1.28!important;
+ text-align:center!important;margin-inline:auto!important;
+}
+body.reading-mode .book-cover-face .cover-chapter-no {font-size:clamp(14px,1.2vw,20px)!important;letter-spacing:.22em;color:#d9b880}
+body.reading-mode .book-cover-face .cover-chapter-text {font-size:clamp(24px,2.8vw,40px)!important;font-weight:600;
+ line-height:1.32!important;letter-spacing:.02em;max-width:100%;text-wrap:balance}
+@media(max-width:680px){
+ body[data-scene="reader"] .doc-reader-nav {top:0;padding:9px 10px;gap:6px}
+ body[data-scene="reader"] .doc-reader-nav button {flex:1 1 auto;padding:10px 8px;font-size:12px}
+ body[data-scene="canon"] .canon-page-actions span {order:3;flex-basis:100%}
+ body.reading-mode .book-cover-face .cover-chapter-text {font-size:clamp(21px,5.3vw,30px)!important}
+ body.reading-mode .book-cover-face .cover-book-title {width:86%!important;max-width:86%!important}
+}

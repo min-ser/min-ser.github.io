@@ -1,0 +1,102 @@
+[
+  {
+    "w": 390,
+    "h": 844,
+    "title": "천류관",
+    "visible": true,
+    "crests": [
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      }
+    ],
+    "cards": 4,
+    "buttons": 2,
+    "overflow": false,
+    "hero": 696,
+    "viewport": 844
+  },
+  {
+    "w": 360,
+    "h": 780,
+    "title": "천류관",
+    "visible": true,
+    "crests": [
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      }
+    ],
+    "cards": 4,
+    "buttons": 2,
+    "overflow": false,
+    "hero": 661,
+    "viewport": 780
+  },
+  {
+    "w": 430,
+    "h": 932,
+    "title": "천류관",
+    "visible": true,
+    "crests": [
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      }
+    ],
+    "cards": 4,
+    "buttons": 2,
+    "overflow": false,
+    "hero": 648,
+    "viewport": 932
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "title": "천류관",
+    "visible": true,
+    "crests": [
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      },
+      {
+        "ok": true,
+        "width": 640
+      }
+    ],
+    "cards": 4,
+    "buttons": 2,
+    "overflow": false,
+    "hero": 450,
+    "viewport": 900
+  }
+]

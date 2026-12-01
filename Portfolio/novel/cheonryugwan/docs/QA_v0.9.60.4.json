@@ -1,0 +1,57 @@
+{
+  "version": "v0.9.60.4",
+  "source": "v0.9.60.3_NAVIGATION_FIX",
+  "test_data": "publishing preview fixture only, not production NOVEL",
+  "results": [
+    {
+      "width": 360,
+      "all_docs": 11,
+      "characters": 6,
+      "search_count": 1,
+      "outline_headings": 4,
+      "world_quicknav": true,
+      "horizontal_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 390,
+      "all_docs": 11,
+      "characters": 6,
+      "search_count": 1,
+      "outline_headings": 4,
+      "world_quicknav": true,
+      "horizontal_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 430,
+      "all_docs": 11,
+      "characters": 6,
+      "search_count": 1,
+      "outline_headings": 4,
+      "world_quicknav": true,
+      "horizontal_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 1440,
+      "all_docs": 11,
+      "characters": 6,
+      "search_count": 1,
+      "outline_headings": 4,
+      "world_quicknav": true,
+      "horizontal_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 1920,
+      "all_docs": 11,
+      "characters": 6,
+      "search_count": 1,
+      "outline_headings": 4,
+      "world_quicknav": true,
+      "horizontal_overflow": 0,
+      "js_errors": []
+    }
+  ]
+}

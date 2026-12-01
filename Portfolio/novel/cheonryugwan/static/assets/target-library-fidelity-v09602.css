@@ -1,0 +1,60 @@
+/* 天流館 v0.9.60.2 — official novel-library composition, non-destructive layer. */
+/* Source of truth: docs/design/novel-library.png. Preserve all DOM buttons and original imagery. */
+body[data-scene="novel"] #main {position:relative!important; isolation:isolate;}
+body[data-scene="novel"] #main::before {
+  background-image:linear-gradient(180deg,rgba(5,10,19,.02) 0%,rgba(6,13,25,.03) 48%,rgba(4,10,20,.35) 100%),url("archive-moonlit-valley-v09593.webp")!important;
+  background-size:cover!important;background-position:center 46%!important;
+  background-repeat:no-repeat!important;filter:saturate(1.14) brightness(1.13)!important;
+}
+body[data-scene="novel"] #main::after {pointer-events:none!important;background:radial-gradient(ellipse 75% 72% at center 48%,transparent 44%,rgba(3,8,18,.29) 100%)!important;}
+body[data-scene="novel"] .cinema-library {overflow:hidden!important;}
+body[data-scene="novel"] .cinema-library-inner {max-width:1610px!important;min-height:min(840px,calc(100svh - 72px))!important;padding:clamp(12px,1.7vw,24px) clamp(23px,3.4vw,60px) 18px!important;justify-content:center!important;}
+body[data-scene="novel"] .cinema-library-layout {grid-template-columns:minmax(250px,.96fr) minmax(400px,1.76fr) minmax(250px,.96fr)!important;gap:clamp(24px,2.7vw,45px)!important;align-items:center!important;}
+body[data-scene="novel"] .cinema-library-panel {height:min(680px,72svh)!important;min-height:560px!important;background:linear-gradient(160deg,rgba(5,15,28,.96),rgba(8,18,32,.97))!important;box-shadow:inset 0 0 0 4px #061323,inset 0 0 0 5px #dbb47eaa,inset 0 0 0 10px #0b1b2d,inset 0 0 0 11px #8a633caa,0 20px 34px #01050cbe!important;}
+body[data-scene="novel"] .cinema-panel-title {letter-spacing:.15em!important;color:#ffe0a4!important;text-shadow:0 2px 11px #02050e!important;}
+body[data-scene="novel"] .cinema-library-center {overflow:visible!important;min-width:0!important;}
+body[data-scene="novel"] .cinema-book-scene {width:min(100%,415px)!important;max-width:415px!important;filter:drop-shadow(8px 17px 12px rgba(0,4,12,.86))!important;}
+body[data-scene="novel"] .cinema-book-cover {z-index:2!important;}
+body[data-scene="novel"] .cinema-reference-cover {max-height:100%!important;object-fit:contain!important;filter:saturate(1.1) contrast(1.05) drop-shadow(5px 4px 5px #010309c4)!important;}
+body[data-scene="novel"] .cinema-prop-stage {z-index:0!important;opacity:.95!important;filter:drop-shadow(0 13px 9px #01040cba)!important;}
+body[data-scene="novel"] .cinema-stage-lantern {z-index:2!important;pointer-events:none!important;}
+body[data-scene="novel"] .cinema-library-center h1 {font-size:clamp(36px,3.35vw,54px)!important;line-height:1.15!important;letter-spacing:.17em!important;margin:15px 0 8px!important;}
+body[data-scene="novel"] .cinema-feature-chapter {font-size:clamp(18px,1.75vw,27px)!important;line-height:1.35!important;}
+body[data-scene="novel"] .cinema-read-button {position:relative!important;z-index:7!important;min-height:48px!important;touch-action:manipulation;}
+body[data-scene="novel"] .cinema-library-panel::before,body[data-scene="novel"] .cinema-library-panel::after,body[data-scene="novel"] .cinema-library-glow,body[data-scene="novel"] .cinema-prop-stage {pointer-events:none!important;}
+body[data-scene="novel"] .cinema-volume:focus-visible,body[data-scene="novel"] .cinema-chapter:focus-visible,body[data-scene="novel"] .cinema-read-button:focus-visible {outline:2px solid #ffe5a8!important;outline-offset:3px!important;}
+body[data-scene="novel"] .cinema-info-section p {overflow-wrap:anywhere!important;}
+/* On medium widths avoid squeezing panels beneath the book and decorations. */
+@media (min-width:981px) and (max-width:1250px) {
+ body[data-scene="novel"] .cinema-library-inner {padding-inline:22px!important;}
+ body[data-scene="novel"] .cinema-library-layout {grid-template-columns:minmax(210px,1fr) minmax(300px,1.52fr) minmax(210px,1fr)!important;gap:17px!important;}
+ body[data-scene="novel"] .cinema-library-panel {min-height:530px!important;height:min(650px,74svh)!important;padding:18px!important;}
+ body[data-scene="novel"] .cinema-book-scene {width:min(100%,365px)!important;}
+}
+@media (max-width:980px) {
+ body[data-scene="novel"] .cinema-library-inner {min-height:0!important;padding:18px 18px 26px!important;}
+ body[data-scene="novel"] .cinema-library-layout {grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:18px!important;align-items:start!important;}
+ body[data-scene="novel"] .cinema-library-center {grid-column:1/-1!important;grid-row:1!important;min-height:0!important;}
+ body[data-scene="novel"] .cinema-library-index {grid-column:1!important;grid-row:2!important;}
+ body[data-scene="novel"] .cinema-library-info {grid-column:2!important;grid-row:2!important;}
+ body[data-scene="novel"] .cinema-library-panel {height:auto!important;min-height:0!important;}
+ body[data-scene="novel"] .cinema-book-scene {width:min(67vw,355px)!important;}
+}
+@media (max-width:680px) {
+ body[data-scene="novel"] #main::before {background-image:linear-gradient(180deg,rgba(4,10,20,.06),rgba(4,10,20,.66) 80%),url("archive-moonlit-mobile-v09593.webp")!important;background-position:center top!important;}
+ body[data-scene="novel"] .cinema-library-inner {padding:12px 14px 26px!important;}
+ body[data-scene="novel"] .cinema-library-layout {display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:16px!important;}
+ body[data-scene="novel"] .cinema-library-center {order:0!important;}
+ body[data-scene="novel"] .cinema-library-index {order:1!important;}
+ body[data-scene="novel"] .cinema-library-info {order:2!important;}
+ body[data-scene="novel"] .cinema-book-scene {width:min(76vw,310px)!important;height:auto!important;max-width:310px!important;}
+ body[data-scene="novel"] .cinema-library-center h1 {font-size:clamp(29px,8.1vw,37px)!important;margin:9px 0 5px!important;}
+ body[data-scene="novel"] .cinema-feature-chapter {font-size:clamp(16px,4.6vw,20px)!important;text-align:center!important;}
+ body[data-scene="novel"] .cinema-library-panel {width:100%!important;min-height:0!important;padding:23px 17px!important;}
+ body[data-scene="novel"] .cinema-chapter-scroll {max-height:275px!important;overflow-y:auto!important;}
+ body[data-scene="novel"] .cinema-volume,body[data-scene="novel"] .cinema-chapter {min-height:44px!important;}
+ body[data-scene="novel"] .cinema-read-button {min-height:50px!important;}
+ body[data-scene="novel"] .cinema-stage-lantern {opacity:.45!important;}
+ body[data-scene="novel"] .cinema-library-bottom {flex-wrap:wrap!important;gap:8px!important;}
+}
+@media(prefers-reduced-motion:reduce){body[data-scene="novel"] .cinema-stage-lantern {animation:none!important;}}

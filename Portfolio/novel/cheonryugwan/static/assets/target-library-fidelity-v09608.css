@@ -1,0 +1,190 @@
+/*
+ * 天流館 · v0.9.60.8 / Official novel-library fidelity pass
+ * Real DOM controls only. Do not flatten the official design screenshot into a background.
+ * Scope deliberately limited to the novel route; site header remains owned by v09607.
+ */
+body[data-scene="novel"] {
+  --library-08-gold: #e5c18a;
+  --library-08-filigree: rgba(225, 175, 103, .74);
+}
+body[data-scene="novel"] #main::before {
+  background-image:
+    linear-gradient(180deg,rgba(3,9,17,.035),rgba(4,10,19,.065) 55%,rgba(4,11,20,.22) 100%),
+    url("archive-moonlit-valley-v09593.webp") !important;
+  background-position: center 45% !important;
+  background-size: cover !important;
+  filter: brightness(1.1) saturate(1.07) !important;
+}
+body[data-scene="novel"] #main::after {
+  background: radial-gradient(ellipse 82% 85% at 50% 45%, transparent 28%,rgba(3,9,18,.16) 87%,rgba(3,9,18,.34)) !important;
+}
+body[data-scene="novel"] .cinema-library {
+  min-height: calc(100svh - var(--crg-site-header-height,64px)) !important;
+}
+body[data-scene="novel"] .cinema-library::before {
+  background: linear-gradient(180deg,transparent 0%,transparent 80%,rgba(4,10,19,.34) 100%) !important;
+}
+body[data-scene="novel"] .cinema-library-glow {
+  background:
+    radial-gradient(ellipse 21% 32% at 50% 33%, rgba(233,176,91,.15),transparent 80%),
+    radial-gradient(ellipse 17% 28% at 7% 21%,rgba(238,151,57,.11),transparent 86%),
+    radial-gradient(ellipse 21% 35% at 94% 27%,rgba(145,190,227,.10),transparent 85%) !important;
+}
+body[data-scene="novel"] .cinema-panel-title {
+  color:#f4d8a4!important;
+  text-shadow:0 2px 5px #000,0 0 12px rgba(238,180,104,.2)!important;
+}
+body[data-scene="novel"] .cinema-library-panel {
+  background:linear-gradient(155deg,rgba(8,22,38,.98),rgba(7,19,33,.965) 52%,rgba(9,25,43,.975))!important;
+  border:1px solid #cfa36b!important;
+  box-shadow:
+    inset 0 0 0 3px #081425,
+    inset 0 0 0 4px rgba(221,174,107,.83),
+    inset 0 0 0 8px #081a2d,
+    inset 0 0 0 9px rgba(171,121,61,.46),
+    0 15px 34px rgba(0,4,11,.68) !important;
+}
+body[data-scene="novel"] .cinema-library-panel::before,
+body[data-scene="novel"] .cinema-library-panel::after {
+  opacity:1!important;filter:drop-shadow(0 0 4px #d6a56533)!important;
+}
+body[data-scene="novel"] .cinema-volume {
+  border-color:rgba(203,158,93,.8)!important;
+  background:linear-gradient(110deg,rgba(33,48,67,.96),rgba(15,30,49,.96))!important;
+}
+body[data-scene="novel"] .cinema-volume.active {
+  background:linear-gradient(100deg,rgba(104,75,43,.9),rgba(35,49,66,.98))!important;
+}
+body[data-scene="novel"] .cinema-chapter.selected {
+  box-shadow: inset 0 0 0 1px rgba(246,206,147,.35),0 0 13px rgba(230,164,73,.35)!important;
+}
+body[data-scene="novel"] .cinema-library-center::before {
+  background:radial-gradient(ellipse at 50% 42%,rgba(214,152,67,.16),transparent 75%)!important;
+}
+body[data-scene="novel"] .cinema-book-scene {
+  filter:drop-shadow(10px 20px 17px rgba(0,3,10,.86))!important;
+}
+body[data-scene="novel"] .cinema-reference-cover {
+  filter:drop-shadow(4px 11px 11px rgba(0,0,0,.6)) contrast(1.035) saturate(1.055)!important;
+}
+body[data-scene="novel"] .cinema-prop-stage {
+  pointer-events:none!important;
+  filter:drop-shadow(0 17px 10px rgba(0,3,9,.55)) brightness(1.035)!important;
+}
+body[data-scene="novel"] .cinema-library-center>h1 {
+  color:#ffdc9b!important;-webkit-text-fill-color:#ffdc9b!important;
+  text-shadow:0 2px 5px #020408,0 0 17px rgba(228,169,83,.3)!important;
+}
+body[data-scene="novel"] .cinema-feature-chapter {
+  color:#f1d5a6!important;
+}
+body[data-scene="novel"] .cinema-read-button:focus-visible,
+body[data-scene="novel"] .cinema-chapter:focus-visible,
+body[data-scene="novel"] .cinema-volume:focus-visible {
+  outline:2px solid #ffe3aa!important;outline-offset:3px!important;
+}
+body[data-scene="novel"] .cinema-info-facts dd,
+body[data-scene="novel"] .cinema-info-section p {
+  overflow-wrap:anywhere;
+}
+@media (min-width:1261px){
+  body[data-scene="novel"] .cinema-library-inner {
+    max-width:1540px!important;
+    min-height:max(790px,calc(100svh - var(--crg-site-header-height,64px)))!important;
+    padding:clamp(15px,1.8vw,26px) clamp(48px,calc(475px - 25vw),120px) 34px!important;
+  }
+  body[data-scene="novel"] .cinema-library-layout {
+    grid-template-columns:minmax(235px,.92fr) minmax(380px,1.65fr) minmax(235px,.92fr)!important;
+    gap:clamp(35px,3.4vw,56px)!important;
+    align-items:center!important;
+  }
+  body[data-scene="novel"] .cinema-library-panel {
+    height:clamp(580px,73svh,690px)!important;min-height:0!important;
+    padding:clamp(18px,1.8vw,28px)!important;
+  }
+  body[data-scene="novel"] .cinema-book-scene {
+    width:min(100%,400px)!important;max-width:400px!important;
+  }
+  body[data-scene="novel"] .cinema-stage-lantern {
+    width:clamp(65px,7.2vw,112px)!important;top:clamp(50px,6vw,102px)!important;left:clamp(6px,1.6vw,28px)!important;
+    opacity:.96!important;
+  }
+  body[data-scene="novel"] .cinema-library-bottom {
+    margin-top:22px!important;opacity:.82!important;
+  }
+  body[data-scene="novel"] .cinema-library-eyebrow {
+    padding-bottom:17px!important;
+  }
+  body[data-scene="novel"] .cinema-chapter-scroll {
+    max-height:clamp(260px,37vh,400px)!important;
+  }
+}
+@media (min-width:981px) and (max-width:1260px){
+  body[data-scene="novel"] .cinema-library-inner {
+    padding:18px 33px 25px!important;max-width:1220px!important;
+  }
+  body[data-scene="novel"] .cinema-library-layout {
+    grid-template-columns:minmax(210px,.92fr) minmax(335px,1.56fr) minmax(210px,.92fr)!important;
+    gap:19px!important;
+  }
+  body[data-scene="novel"] .cinema-library-panel {
+    height:clamp(540px,73svh,680px)!important;min-height:0!important;
+  }
+  body[data-scene="novel"] .cinema-stage-lantern {left:9px!important;opacity:.85!important;}
+}
+@media (max-width:980px) {
+  body[data-scene="novel"] .cinema-library-panel {
+    box-shadow:inset 0 0 0 3px #091729,inset 0 0 0 4px #d9ad75a8,0 16px 27px #01050da8!important;
+  }
+  body[data-scene="novel"] .cinema-book-scene {
+    filter:drop-shadow(8px 14px 11px #01040dbb)!important;
+  }
+  body[data-scene="novel"] .cinema-library-bottom {padding-bottom:18px!important;}
+}
+@media (max-width:680px) {
+  body[data-scene="novel"] .cinema-library-inner {
+    padding:12px 16px 24px!important;
+  }
+  body[data-scene="novel"] .cinema-library-layout {gap:18px!important;}
+  body[data-scene="novel"] .cinema-library-panel {
+    padding:23px 20px!important;
+  }
+  body[data-scene="novel"] .cinema-stage-lantern {
+    opacity:.55!important;pointer-events:none!important;
+  }
+  body[data-scene="novel"] .cinema-prop-stage {opacity:.84!important;pointer-events:none!important;}
+  body[data-scene="novel"] .cinema-info-landscape {max-height:165px!important;}
+}
+@media (prefers-reduced-motion:reduce){
+  body[data-scene="novel"] .cinema-stage-lantern {animation:none!important}
+}
+
+/* Visual details present in the official target but previously absent from the DOM. */
+body[data-scene="novel"] .cinema-feature-rule {
+  position:relative!important;width:min(82%,315px)!important;
+  display:flex!important;justify-content:center!important;
+  margin:6px auto 12px!important;
+}
+body[data-scene="novel"] .cinema-feature-rule::before,
+body[data-scene="novel"] .cinema-feature-rule::after {
+  content:"";position:absolute;top:50%;width:30%;height:1px;
+  background:linear-gradient(90deg,transparent,#c69b60,transparent);
+  pointer-events:none;
+}
+body[data-scene="novel"] .cinema-feature-rule::before {left:0}
+body[data-scene="novel"] .cinema-feature-rule::after {right:0}
+body[data-scene="novel"] .cinema-info-keywords {
+  margin-top:auto!important;padding-top:10px!important;
+}
+body[data-scene="novel"] .cinema-keyword-chips {
+  display:flex;flex-wrap:wrap;gap:5px 6px;align-items:center;
+}
+body[data-scene="novel"] .cinema-keyword-chips>span {
+  display:inline-block;padding:4px 8px;
+  border:1px solid rgba(215,171,101,.65);
+  border-radius:2px;background:linear-gradient(150deg,rgba(44,57,71,.85),rgba(16,30,46,.9));
+  color:#e8c994;font-size:11px;line-height:1.25;white-space:nowrap;
+}
+@media(max-width:680px){
+  body[data-scene="novel"] .cinema-keyword-chips>span {font-size:12px;padding:6px 9px}
+}

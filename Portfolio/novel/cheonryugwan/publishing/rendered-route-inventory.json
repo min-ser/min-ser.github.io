@@ -1,0 +1,18 @@
+{
+  "routes": [
+    "home",
+    "novel",
+    "characters",
+    "relationships",
+    "costumes",
+    "world",
+    "canon",
+    "history",
+    "design",
+    "reader",
+    "character-profile",
+    "document"
+  ],
+  "engine": "Same app.js render() DOM capture; no additional UI implementation",
+  "preview_bytes": 16994357
+}

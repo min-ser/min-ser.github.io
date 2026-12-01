@@ -1,0 +1,22 @@
+{
+  "orthodox-crest.webp": {
+    "same": true,
+    "sha256": "9ba2c78bf42e9adbda3681bbd5b2fe6c9810ab4f15e1a5ebac68f5f21c6980ae"
+  },
+  "unorthodox-crest.webp": {
+    "same": true,
+    "sha256": "a19702bad58619f2e996df33b50e37a95cfc9ec577d4e3d8e007cad030bcff21"
+  },
+  "demonic-crest.webp": {
+    "same": true,
+    "sha256": "240600ed41a9b6b33003dcbc01a222a891daa73cbfad4e5502174baced086b9a"
+  },
+  "archive-moonlit-valley-v09593.webp": {
+    "same": true,
+    "sha256": "6f5a72abd48905dac8f40d584a11da0ac254e94d443b864eff1719e01ac7ef86"
+  },
+  "archive-moonlit-mobile-v09593.webp": {
+    "same": true,
+    "sha256": "82d36135a5565ddbc64dc0c06a758676152f20cbd941c0983bfe8b011d73684a"
+  }
+}

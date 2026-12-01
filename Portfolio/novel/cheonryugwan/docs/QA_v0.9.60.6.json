@@ -1,0 +1,71 @@
+{
+  "version": "v0.9.60.6",
+  "scope": "mobile infinite vertical parchment reading; desktop folio unchanged",
+  "source": "v0.9.60.5 repository code",
+  "runtime": "Headless Chromium with 14-chapter sample fixture (not operational manuscript)",
+  "viewport_results": [
+    {
+      "viewport": 390,
+      "scroll": {
+        "scroll": 390,
+        "client": 390
+      },
+      "errors": [],
+      "parchment": true
+    },
+    {
+      "viewport": 360,
+      "scroll": {
+        "scroll": 360,
+        "client": 360
+      },
+      "errors": [],
+      "parchment": true
+    },
+    {
+      "viewport": 430,
+      "scroll": {
+        "scroll": 430,
+        "client": 430
+      },
+      "errors": [],
+      "parchment": true
+    },
+    {
+      "viewport": 1440,
+      "scroll": {
+        "scroll": 1440,
+        "client": 1440
+      },
+      "errors": [],
+      "parchment": false
+    },
+    {
+      "viewport": 1920,
+      "scroll": {
+        "scroll": 1920,
+        "client": 1920
+      },
+      "errors": [],
+      "parchment": false
+    }
+  ],
+  "interaction_tests": [
+    "mobile: long continuous scroll without page cutting",
+    "mobile: save bookmark and jump to same scroll position",
+    "mobile: leave/reopen chapter restores scroll position",
+    "mobile: scroll to top",
+    "mobile: end-of-chapter navigation",
+    "desktop: two-page book opening and pagination remains"
+  ],
+  "npm": [
+    "check",
+    "test:integration",
+    "test:viewport"
+  ],
+  "limitations": [
+    "Private NOVEL production data not synchronized",
+    "Mobile Safari physical device not tested",
+    "Official design approval not provided"
+  ]
+}

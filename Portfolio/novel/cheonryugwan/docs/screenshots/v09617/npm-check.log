@@ -1,0 +1,31 @@
+
+> cheonryugwan-novel-archive@0.9.60.17 check
+> node scripts/preflight.mjs && node --check app.js && node --check scripts/build-novel.mjs && node --check scripts/dev.mjs && node --check scripts/build.mjs && node --check scripts/sync-source.mjs && node --check scripts/verify-dist.mjs && node --check scripts/build-reference-preview.mjs && node --check scripts/test-layout.mjs && npm run test:styles && npm run audit:css && node scripts/test-archive-unified.mjs && npm run test:css-duplicates && npm run test:css-ownership
+
+[PREFLIGHT] cheonryugwan-novel-archive@0.9.60.17: required files and npm script references OK
+
+> cheonryugwan-novel-archive@0.9.60.17 test:styles
+> node scripts/test-styles.mjs
+
+[STYLES] Shared CSS layers and final home owner in controlled cascade order
+
+> cheonryugwan-novel-archive@0.9.60.17 audit:css
+> node scripts/audit-css.mjs
+
+[CSS AUDIT] foundation-legacy.css: 115441 bytes, 151 !important, 227 repeated selectors
+[CSS AUDIT] components-legacy.css: 52717 bytes, 150 !important, 93 repeated selectors
+[CSS AUDIT] layout-canonical.css: 6046 bytes, 71 !important, 13 repeated selectors
+[CSS AUDIT] home-v0928.css: 28470 bytes, 72 !important, 40 repeated selectors
+[CSS AUDIT] design-components.css: 2922 bytes, 1 !important, 0 repeated selectors
+[CSS AUDIT] archive-unified.css: 1370 bytes, 0 !important, 1 repeated selectors
+[DESIGN] verified CSS cascade, 10 routes, shared chrome, assets: OK
+
+> cheonryugwan-novel-archive@0.9.60.17 test:css-duplicates
+> node scripts/test-css-duplicates.mjs
+
+[CSS DEDUP] Removed 40 repeated declarations; touch-action baseline unique
+
+> cheonryugwan-novel-archive@0.9.60.17 test:css-ownership
+> node scripts/test-css-ownership.mjs
+
+[CSS OWNERSHIP] Shared tokens, chrome, panels and page rules separated

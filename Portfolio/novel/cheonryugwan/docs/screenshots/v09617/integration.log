@@ -1,0 +1,8 @@
+
+> cheonryugwan-novel-archive@0.9.60.17 test:integration
+> node scripts/test-integration.mjs
+
+fatal: not a git repository (or any of the parent directories): .git
+[NOVEL] 학관편 회차 검증 14편, 누락 0편, 최소 기준 미지정
+Generated 14 public Markdown documents, 1 assets
+[INTEGRATION] Fixture passed; no test content written into project static/

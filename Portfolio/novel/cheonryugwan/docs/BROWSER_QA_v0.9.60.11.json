@@ -1,0 +1,650 @@
+[
+  {
+    "width": 1440,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 1423,
+      "height": 64
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 1423,
+      "height": 64
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 285.75,
+        "height": 285.75,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 801.625,
+          "y": 218.8125
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 247.640625,
+        "height": 247.640625,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 652.390625,
+          "y": 417.703125
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 247.640625,
+        "height": 247.640625,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 988.96875,
+          "y": 417.703125
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 627,
+      "y": 218.8125,
+      "width": 635,
+      "height": 510
+    },
+    "actions_box": {
+      "x": 101.796875,
+      "y": 649.640625,
+      "width": 569.203125,
+      "height": 51
+    },
+    "novel": 1,
+    "overflow": -15,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 1920,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 1903,
+      "height": 64
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 1903,
+      "height": 64
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 285.75,
+        "height": 285.75,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 801.625,
+          "y": 245.296875
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 247.640625,
+        "height": 247.640625,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 652.390625,
+          "y": 444.1875
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 247.640625,
+        "height": 247.640625,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 988.96875,
+          "y": 444.1875
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 627,
+      "y": 245.296875,
+      "width": 635,
+      "height": 510
+    },
+    "actions_box": {
+      "x": 121,
+      "y": 702.53125,
+      "width": 550,
+      "height": 51
+    },
+    "novel": 1,
+    "overflow": -15,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 390,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 388,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 388,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 138.59375,
+        "height": 138.59375,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 125.703125,
+          "y": 522.65625
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 122.09375,
+        "height": 122.09375,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 46.5,
+          "y": 575.28125
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 122.09375,
+        "height": 122.09375,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 221.40625,
+          "y": 575.28125
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 30,
+      "y": 526.15625,
+      "width": 330,
+      "height": 175.5
+    },
+    "actions_box": {
+      "x": 25,
+      "y": 730.65625,
+      "width": 340,
+      "height": 48
+    },
+    "novel": 1,
+    "overflow": 0,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 360,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 358,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 358,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 130.1875,
+        "height": 130.1875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 114.90625,
+          "y": 521.3125
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 114.6875,
+        "height": 114.6875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 40.5,
+          "y": 573.5
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 114.6875,
+        "height": 114.6875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 204.8125,
+          "y": 573.5
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 25,
+      "y": 524.78125,
+      "width": 310,
+      "height": 174
+    },
+    "actions_box": {
+      "x": 25,
+      "y": 727.78125,
+      "width": 310,
+      "height": 48
+    },
+    "novel": 1,
+    "overflow": 0,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 430,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 428,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 428,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 138.59375,
+        "height": 138.59375,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 145.703125,
+          "y": 527.375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 122.09375,
+        "height": 122.09375,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 66.5,
+          "y": 585.40625
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 122.09375,
+        "height": 122.09375,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 241.40625,
+          "y": 585.40625
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 50,
+      "y": 531.234375,
+      "width": 330,
+      "height": 193.5
+    },
+    "actions_box": {
+      "x": 25,
+      "y": 753.734375,
+      "width": 380,
+      "height": 48
+    },
+    "novel": 1,
+    "overflow": 0,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 1024,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 1007,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 1007,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 211.5,
+        "height": 211.5,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 635.359375,
+          "y": 218.390625
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 183.296875,
+        "height": 183.296875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 524.90625,
+          "y": 374.390625
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 183.296875,
+        "height": 183.296875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 774.015625,
+          "y": 374.390625
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 506.109375,
+      "y": 218.390625,
+      "width": 470,
+      "height": 400
+    },
+    "actions_box": {
+      "x": 62.4375,
+      "y": 541.5,
+      "width": 673.671875,
+      "height": 51
+    },
+    "novel": 1,
+    "overflow": -15,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 768,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 766,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 766,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 162.421875,
+        "height": 162.421875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 429.4296875,
+          "y": 259.34375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 140.765625,
+        "height": 140.765625,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 344.609375,
+          "y": 415.34375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 140.765625,
+        "height": 140.765625,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 535.921875,
+          "y": 415.34375
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 330.171875,
+      "y": 259.34375,
+      "width": 360.953125,
+      "height": 400
+    },
+    "actions_box": {
+      "x": 47.078125,
+      "y": 580.28125,
+      "width": 513.09375,
+      "height": 51
+    },
+    "novel": 1,
+    "overflow": 0,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 820,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 818,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 818,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 173.421875,
+        "height": 173.421875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 474.1015625,
+          "y": 284.375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 150.296875,
+        "height": 150.296875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 383.53125,
+          "y": 440.375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 150.296875,
+        "height": 150.296875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 587.8125,
+          "y": 440.375
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 368.125,
+      "y": 284.375,
+      "width": 385.390625,
+      "height": 400
+    },
+    "actions_box": {
+      "x": 50.1875,
+      "y": 606.78125,
+      "width": 547.9375,
+      "height": 51
+    },
+    "novel": 1,
+    "overflow": 0,
+    "errors": [],
+    "missing": []
+  },
+  {
+    "width": 1100,
+    "header": {
+      "x": 1,
+      "y": 0,
+      "width": 1083,
+      "height": 60
+    },
+    "header_after": {
+      "x": 1,
+      "y": 0,
+      "width": 1083,
+      "height": 60
+    },
+    "hero_marks": [
+      {
+        "src": "https://crg.test/assets/orthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 211.5,
+        "height": 211.5,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 690.828125,
+          "y": 249.484375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/unorthodox-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 183.296875,
+        "height": 183.296875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 580.375,
+          "y": 405.484375
+        }
+      },
+      {
+        "src": "https://crg.test/assets/demonic-crest.webp",
+        "visible": "visible",
+        "opacity": "1",
+        "width": 183.296875,
+        "height": 183.296875,
+        "complete": true,
+        "naturalWidth": 640,
+        "rect": {
+          "x": 829.484375,
+          "y": 405.484375
+        }
+      }
+    ],
+    "sigils_box": {
+      "x": 561.578125,
+      "y": 249.484375,
+      "width": 470,
+      "height": 400
+    },
+    "actions_box": {
+      "x": 67,
+      "y": 577,
+      "width": 724.578125,
+      "height": 51
+    },
+    "novel": 1,
+    "overflow": -15,
+    "errors": [],
+    "missing": []
+  }
+]

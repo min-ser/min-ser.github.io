@@ -1,0 +1,110 @@
+[
+  {
+    "route": "home",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "novel",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "characters",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "relationships",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "costumes",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "world",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "canon",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "history",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "route": "design",
+    "header": {
+      "x": 1,
+      "y": 0,
+      "w": 1423,
+      "h": 64
+    },
+    "mainChildren": 1
+  },
+  {
+    "animationTransformChanged": true,
+    "before": "matrix(1, 0, 0, 1, 0, 0)",
+    "after": "matrix(1, 0, 0, 1, 0, -0.622755)",
+    "pageErrors": []
+  },
+  {
+    "noJSWidth": 390,
+    "routeCount": 12,
+    "charactersVisible": true,
+    "overflow": false
+  },
+  {
+    "noJSWidth": 1440,
+    "routeCount": 12,
+    "charactersVisible": true,
+    "overflow": false
+  }
+]

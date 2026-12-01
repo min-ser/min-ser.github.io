@@ -1,0 +1,5 @@
+
+> cheonryugwan-novel-archive@0.9.60.17 test:viewport
+> node scripts/test-viewport.mjs
+
+[VIEWPORT] Static selector, responsive, menu and CSS path checks passed (not a browser visual test).

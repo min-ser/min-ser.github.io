@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>천류관 · v0.9.60 공식 시안 비교 검수</title>
+<style>
+:root{color-scheme:dark;--gold:#dabb82;--ink:#07101b;--panel:#12202e;--line:#9c7548}*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#19314d,#08111d 68%);color:#f4dfb6;font-family:Georgia,"Noto Serif KR","Malgun Gothic",serif}
+header{border-bottom:1px solid #bb8e54;background:#07121de8;padding:18px clamp(16px,3vw,42px);display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}
+h1{font-size:23px;margin:0;letter-spacing:.09em}header small{color:#c9b28c}nav{display:flex;gap:9px;flex-wrap:wrap}a,button{color:#f4d39e;border:1px solid #b8945c;background:#1d2936;padding:10px 13px;text-decoration:none;font:inherit;cursor:pointer;border-radius:4px}a:hover,button:hover{background:#443321}button[aria-pressed=true]{background:#845b2d;color:#fff2ca}
+main{padding:20px clamp(12px,2vw,28px)}.hint{font-size:13px;color:#dac9ab;line-height:1.8;margin:0 0 16px}
+.samples{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:linear-gradient(155deg,#122033,#071521);border:1px solid #9d7546;min-width:0;box-shadow:inset 0 0 0 4px #0b1623,0 10px 35px #02060b80}
+.panel-head{padding:10px 14px;border-bottom:1px solid #6e543c;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:14px}
+.surface{min-height:240px;display:flex;justify-content:center;align-items:flex-start;overflow:auto;background:#07111e}
+.surface img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.surface iframe{border:0;width:100%;height:700px;min-width:320px;background:#07111e}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.controls span{font-size:12px;color:#d3b892}
+#preview{margin:0 auto}.warn{border-left:3px solid #d6a65f;background:#1b222d;padding:12px 16px;line-height:1.6;font-size:13px;margin:18px 0 0}
+@media(max-width:1050px){.samples{grid-template-columns:1fr}.surface iframe{height:650px}}
+@media(max-width:460px){h1{font-size:18px}.surface iframe{height:700px}}
+</style>
+</head>
+<body>
+<header><div><h1>天流館 · 공식 목표 시안 검수</h1><small>Novel Archive v0.9.60 · 원화와 실제 조작 UI 분리 비교</small></div><nav><a href="./publishing/index.html#novel" target="_blank" rel="noopener">실제 퍼블리싱 열기</a><a href="./index.html#novel" target="_blank" rel="noopener">운영 화면 열기</a></nav></header>
+<main>
+<p class="hint">좌측은 공식 목표 시안 <code>assets/design/novel-library.png</code> (소스 경로는 static/assets/design/), 우측은 패치를 적용한 <strong>기존 퍼블리싱 화면</strong>입니다. 우측 iframe 안에서는 메뉴·목차·읽기 버튼을 직접 클릭할 수 있습니다. 전체 시안 이미지를 운영 UI 배경으로 사용하지 않습니다.</p>
+<div class="samples">
+ <section class="panel"><div class="panel-head"><strong>공식 목표 원화</strong><span>DESIGN TARGET</span></div><div class="surface"><img src="./assets/design/novel-library.png" alt="천류관 공식 서가 디자인 시안" onerror="document.getElementById('missing').hidden=false"></div></section>
+ <section class="panel"><div class="panel-head"><strong>v0.9.60 실제 인터랙션</strong><div class="controls"><span>검수 너비</span><button type="button" aria-pressed="true" data-width="100%">PC</button><button type="button" aria-pressed="false" data-width="768px">768</button><button type="button" aria-pressed="false" data-width="390px">390</button><button type="button" aria-pressed="false" data-width="320px">320</button></div></div><div class="surface"><iframe id="preview" title="천류관 v0.9.60 실제 퍼블리싱 인터랙션" src="./publishing/index.html#novel" loading="eager"></iframe></div></section>
+</div>
+<div class="warn" id="missing" hidden>공식 원화 파일을 찾지 못했습니다. 기존 ZIP 안의 <code>static/assets/design/novel-library.png</code> 위치를 확인하세요. 원화를 임의 대체하지 않습니다.</div>
+<div class="warn">현재 비교 페이지는 <strong>최종 승인 도구</strong>이며 승인 자체가 아닙니다. 실제 1440/1920px 브라우저 화면 캡처, iPhone Safari 및 GitHub Pages 배포 검수는 별도로 확인해야 합니다.</div>
+</main>
+<script>
+for(const b of document.querySelectorAll('button[data-width]')){b.addEventListener('click',()=>{for(const other of document.querySelectorAll('button[data-width]'))other.setAttribute('aria-pressed',String(other===b));document.getElementById('preview').style.width=b.dataset.width})}
+</script>
+</body>
+</html>
