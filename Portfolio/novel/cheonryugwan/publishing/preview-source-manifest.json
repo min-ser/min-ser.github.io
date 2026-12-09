@@ -1,9 +1,9 @@
 {
-  "version": "0.9.60.18",
+  "version": "0.9.60.28",
   "source": "index.html + static/assets/*.css + app.js",
   "hashes": {
-    "app.js": "c91d062100bc1938d3709b7114f697c7fa10920c0a599adfa312dd7486bb250e",
-    "index.html": "d31eba55243418e97b76a4fc367dffc0b9769198e2f46818bf95f40d42a29f85"
+    "app.js": "59c569db8f24addb4de9650d572ba78580fccf42291fef2315c4f6f3acc017d9",
+    "index.html": "5fbfc171f4ff955d6eafe4c657d2d42d0e94811aeb8fb1e04a87c2901cf33fcf"
   },
   "styleSources": [
     "assets/design-tokens.css",
@@ -43,11 +43,23 @@
     "assets/mobile-parchment-v09606.css",
     "assets/mobile-parchment-premium-v09607.css",
     "assets/target-library-fidelity-v09608.css",
+    "assets/site-layout-effects-v09620.css",
+    "assets/site-cinematic-v09619.css",
+    "assets/library-cinematic-v09622.css",
+    "assets/reader-finish-v09623.css",
+    "assets/character-finish-v09624.css",
+    "assets/relations-gallery-finish-v09625.css",
+    "assets/world-canon-finish-v09626.css",
+    "assets/site-ui-finish-v09627.css",
+    "assets/performance-accessibility-v09628.css",
+    "assets/story-canon-v09628-content.css",
     "assets/site-header-canonical-v09607.css",
     "assets/library-book-entry-v09610.css",
     "assets/home-v0928.css"
   ],
-  "mediaCount": 37,
-  "outputBytes": 9415968,
-  "fixtureItems": 18
+  "mediaCount": 38,
+  "outputBytes": 10813076,
+  "sourceItems": 84,
+  "sourceVersion": "v5.193",
+  "sourceKind": "approved-manuscript"
 }

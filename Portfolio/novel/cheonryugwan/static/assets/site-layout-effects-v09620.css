@@ -1,0 +1,88 @@
+/* 天流館 v0.9.60.20 — Single owner for site-wide geometry, scene tokens and L1–L5 presets.
+   All page effects inherit these values. Actual moving layers live in site-cinematic-v09619.css.
+   Header geometry is owned ONLY by site-header-canonical-v09607.css;
+   reader geometry/pagination stays in the reader-specific style sheets. */
+:root{
+  --crg-cine-glow:212,166,103;
+  --crg-cine-ink:#081525;
+  --crg-scene-max-width:1920px;
+  --crg-space-outer:clamp(12px,1.65vw,32px);
+  --crg-space-footer-block:clamp(12px,1.4vw,17px);
+  --crg-scene-depth-l5:.72;
+  --crg-scene-depth-l4:.10;
+  --crg-scene-depth-l3:.20;
+  --crg-scene-depth-l2:.40;
+  --crg-scene-depth-l1:1;
+}
+/* Route-specific palettes are defined ONCE here, never in per-page motion files. */
+body[data-scene="home"]{--crg-cine-glow:217,170,104;--crg-scene-depth-l3:.29;--crg-scene-depth-l4:.12}
+body[data-scene="novel"]{--crg-cine-glow:228,165,94;--crg-scene-depth-l3:.19}
+body[data-scene="characters"],body[data-scene="character-profile"]{--crg-cine-glow:224,151,123;--crg-scene-depth-l3:.14}
+body[data-scene="relationships"]{--crg-cine-glow:206,142,163;--crg-scene-depth-l3:.11}
+body[data-scene="costumes"]{--crg-cine-glow:195,159,210;--crg-scene-depth-l3:.12}
+body[data-scene="world"]{--crg-cine-glow:143,177,183;--crg-scene-depth-l3:.23;--crg-scene-depth-l4:.07}
+body[data-scene="canon"],body[data-scene="document"]{--crg-cine-glow:210,174,125;--crg-scene-depth-l3:.08}
+body[data-scene="history"],body[data-scene="design"]{--crg-cine-glow:172,181,201;--crg-scene-depth-l3:.10}
+body[data-scene="reader"]{--crg-cine-glow:221,188,132;--crg-scene-depth-l2:0}
+
+/* Route-wide shell structure: no hidden extra footer gap or disjoint blank outer gutters.
+   This is intentionally excluded from reading-mode (reader pages own viewport scrolling). */
+body[data-scene]:not(.reading-mode) .shell{
+  display:flex;flex-flow:column nowrap;min-height:100dvh;
+  max-width:var(--crg-scene-max-width);
+}
+body[data-scene]:not(.reading-mode) .shell > #main{
+  flex:1 0 auto;min-width:0;min-height:0;width:100%;
+}
+body[data-scene]:not(.reading-mode) .shell > .footer{
+  flex:0 0 auto;margin:0;min-height:0;
+  padding:var(--crg-space-footer-block) var(--crg-space-outer);
+  line-height:1.55;letter-spacing:.14em;
+}
+body[data-scene]:not(.reading-mode) .shell > .footer::before{margin-bottom:8px}
+body[data-scene="home"] .shell > .footer{display:none!important}
+/* Page containers with their own geometry (book spread, world map, home stage) are never
+   stretched or re-gridded by this uniform peripheral spacing system. */
+body[data-scene]:not(.reading-mode) #main > .page:not(.reader-page){
+  padding-bottom:clamp(34px,3.6vw,60px);
+}
+body[data-scene]:not(.reading-mode) #main :is(.heading,.edition-inner-hero,.world-hero,.canon-cabinet){
+  scroll-margin-top:calc(var(--crg-site-header-height,64px) + 12px);
+}
+/* Atmosphere L5/L4/L3 is not a second replacement screen; preserves actual image + native controls. */
+body[data-scene] .crg-cinema-depth-l5{
+  opacity:var(--crg-scene-depth-l5);
+}
+body[data-scene] .crg-cinema-depth-l3{
+  opacity:var(--crg-scene-depth-l3);
+}
+body[data-scene] .crg-cinema-waterfall{
+  opacity:var(--crg-scene-depth-l4);
+}
+@media(max-width:700px){
+  :root{--crg-space-outer:12px;--crg-space-footer-block:12px;--crg-scene-depth-l2:.25}
+  body[data-scene]:not(.reading-mode) .shell > .footer{font-size:10px;letter-spacing:.08em}
+  body[data-scene]:not(.reading-mode) #main > .page:not(.reader-page){padding-bottom:36px}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-scene] .crg-cinema-depth-l5,body[data-scene] .crg-cinema-depth-l3,
+  body[data-scene] .crg-cinema-depth-l4{animation:none!important;transition:none!important}
+}
+
+
+/* v0.9.60.21 viewport containment: prevent a narrow inner frame / side gutter
+   when mobile in-app file viewers supply a nonstandard containing block.
+   Do not modify .top or reader heights, and keep nested pages scrollable. */
+@media(max-width:700px){
+ html,body{inline-size:100%;max-inline-size:100%;min-inline-size:0;overflow-x:clip}
+ body[data-scene]:not(.reading-mode) .shell{
+   box-sizing:border-box;inline-size:100%;max-inline-size:100%;
+   min-inline-size:0;margin-inline:0!important;
+ }
+ body[data-scene]:not(.reading-mode) .shell > #main{
+   box-sizing:border-box;inline-size:100%;max-inline-size:100%;min-inline-size:0;
+ }
+ body[data-scene]:not(.reading-mode) .shell > #main > .edition-home{
+   max-inline-size:100%;
+ }
+}

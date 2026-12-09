@@ -1,0 +1,251 @@
+/* 《천류관 Novel Archive》 v0.9.60.25
+   Relationship evidence explorer + approved visual gallery final treatment.
+   Deliberate visual hierarchy only: document name mentions are not canonical relationship edges.
+   Original images, data mapping, and zoom/reader handlers are never rewritten. */
+
+body[data-scene="relationships"] .relation-page,
+body[data-scene="costumes"] .costume-gallery{
+  --rg-brass:#e0bd80;--rg-brass-deep:#987246;--rg-navy:#111d2c;
+  width:min(100%,1400px);min-width:0;overflow-wrap:anywhere;
+}
+body[data-scene="relationships"] .relation-layout{
+  position:relative;isolation:isolate;
+  gap:clamp(14px,2.1vw,29px)!important;
+  border:1px solid #c29a60!important;
+  box-shadow:inset 0 0 0 5px #0b1828,inset 0 0 0 6px #cfa56f59,0 23px 42px #0009!important;
+  background:
+   radial-gradient(ellipse at 12% 8%,#b7853e25,transparent 38%),
+   linear-gradient(140deg,#14283b,#0b1523 78%)!important;
+  padding:clamp(12px,2.4vw,30px)!important;
+}
+body[data-scene="relationships"] .relation-side{
+  position:relative;min-width:0;overflow:visible;
+  border:1px solid #bb945c!important;
+  background:linear-gradient(155deg,#20334a,#0b1828 78%)!important;
+  box-shadow:inset 0 0 0 4px #0a1727,inset 0 0 0 5px #c09b653f,0 9px 20px #0007;
+  border-radius:3px;gap:8px;
+}
+body[data-scene="relationships"] .relation-side::before{
+  content:"人物 · RECORDS";display:block;color:#cba776;font:10px Georgia,serif;
+  letter-spacing:.20em;padding:0 0 8px;border-bottom:1px solid #b78b5263;
+}
+body[data-scene="relationships"] .relation-side h3{
+  font-family:"Noto Serif KR","Nanum Myeongjo",serif;
+  color:#efcf98!important;letter-spacing:.065em;margin:6px 0 10px;
+}
+body[data-scene="relationships"] .relation-person{
+  position:relative;min-width:0;min-height:46px;
+  padding:11px 16px!important;text-align:left;cursor:pointer;
+  border:1px solid #6c5a45!important;border-radius:2px;
+  background:linear-gradient(90deg,#18283a,#111d2b)!important;
+  transition:background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+}
+body[data-scene="relationships"] .relation-person.selected,
+body[data-scene="relationships"] .relation-person[aria-pressed="true"]{
+  border-color:#eed0a0!important;
+  color:#fff0d1!important;
+  background:linear-gradient(100deg,#88613a,#372d29 78%)!important;
+  box-shadow:inset 3px 0 0 #f9d394,0 0 14px #c7965c3d;
+}
+body[data-scene="relationships"] .relation-person.selected::after{
+  content:"❖";position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  color:#f9ddb1;font-size:12px;
+}
+body[data-scene="relationships"] .relation-person:hover{border-color:#e0b577!important;transform:translateX(2px)}
+body[data-scene="relationships"] .relation-main{
+  position:relative;min-width:0;
+  border:1px solid #8c6d49!important;
+  background:
+    repeating-linear-gradient(0deg,#805e2010 0 1px,transparent 1px 7px),
+    radial-gradient(ellipse at top right,#fff2d7 0,transparent 55%),
+    linear-gradient(120deg,#f0dec0,#ead0a3 73%,#d2b27f)!important;
+  box-shadow:inset 0 0 0 4px #e9d4b5,inset 0 0 0 5px #92734d9c,0 13px 25px #0005;
+}
+body[data-scene="relationships"] .relation-focus{
+  position:relative;overflow:hidden;
+  margin-bottom:22px;
+  border:1px solid #98724b!important;
+  background:linear-gradient(155deg,#f8e8c8,#ead0a2)!important;
+  box-shadow:0 4px 14px #543b2747,inset 0 0 0 5px #ecd5af;
+}
+body[data-scene="relationships"] .relation-focus::after{
+  content:"緣";position:absolute;right:12px;bottom:-22px;
+  font-size:clamp(66px,10vw,132px);line-height:1;
+  color:#b58c5040;pointer-events:none;
+}
+body[data-scene="relationships"] .relation-cards{
+  position:relative;display:grid;gap:clamp(11px,1.2vw,18px);
+}
+body[data-scene="relationships"] .relation-card{
+  position:relative;min-width:0;overflow:visible;
+  border:1px solid #8d7251!important;
+  background:linear-gradient(135deg,#263e52,#142537 82%)!important;
+  box-shadow:inset 0 0 0 3px #132739,inset 0 0 0 4px #d3ad7542,0 7px 14px #60432c55;
+  padding:clamp(15px,1.6vw,23px)!important;transition:transform .22s ease,box-shadow .22s ease;
+}
+body[data-scene="relationships"] .relation-card::before{
+  content:"";position:absolute;left:0;top:50%;height:1px;width:21px;
+  transform:translateX(-100%);
+  background:repeating-linear-gradient(90deg,#c19b67 0 5px,transparent 5px 9px);
+  pointer-events:none;
+}
+body[data-scene="relationships"] .relation-card::after{
+  content:"";position:absolute;top:9px;right:9px;width:14px;height:14px;
+  border-top:2px solid #d7b17d;border-right:2px solid #d7b17d;opacity:.9;pointer-events:none;
+}
+body[data-scene="relationships"] .relation-card:hover{
+  transform:translateY(-2px);
+  box-shadow:inset 0 0 0 3px #132739,inset 0 0 0 4px #e4be875e,0 9px 24px #0008;
+}
+body[data-scene="relationships"] .relation-card :is(h4,p){overflow-wrap:anywhere}
+body[data-scene="relationships"] .relation-card h4{color:#ffdfac;font-size:clamp(19px,1.8vw,25px)}
+body[data-scene="relationships"] .relation-card small{color:#e0bd88}
+body[data-scene="relationships"] .relation-actions{display:flex;gap:8px;flex-wrap:wrap}
+body[data-scene="relationships"] .relation-actions button,
+body[data-scene="relationships"] .relation-focus button{
+  min-height:44px;min-width:44px;border:1px solid #c9a775!important;
+  color:#f8dfb7;background:linear-gradient(150deg,#2b4459,#14283d)!important;
+  padding:10px 12px;transition:filter .2s ease,transform .2s ease;
+}
+body[data-scene="relationships"] .relation-actions button:is(:hover,:focus-visible){filter:brightness(1.25)}
+body[data-scene="relationships"] .relation-records{border-top:1px solid #92764fa3;margin-top:28px;}
+body[data-scene="relationships"] :is(button,a):focus-visible,
+body[data-scene="costumes"] :is(button,a,select,input):focus-visible{
+  outline:3px solid #ffdb97!important;outline-offset:3px;
+}
+
+
+body[data-scene="relationships"] .relation-main>.notice,
+body[data-scene="relationships"] .relation-cards+.notice{
+  color:#49331e!important;
+  background:linear-gradient(110deg,#eed5a8,#d5b680)!important;
+  border:1px solid #97764d!important;
+  box-shadow:inset 0 0 0 2px #efd8b4;
+  line-height:1.8;
+  font-weight:500;
+}
+body[data-scene="relationships"] .relation-main .relation-records .archive-list{min-width:0}
+
+/* Original official art remains object-fit:contain, including enlarged images. */
+body[data-scene="costumes"] .gallery-intro{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 12%,#cda26628,transparent 38%),
+    linear-gradient(120deg,#1a2a3e,#0e1b2d 77%)!important;
+  border:1px solid #ceaa79!important;
+  box-shadow:inset 0 0 0 5px #101e2f,inset 0 0 0 6px #d4a77758,0 13px 29px #0009!important;
+}
+body[data-scene="costumes"] .gallery-controls{
+  padding:clamp(13px,1.6vw,22px);gap:12px 18px;
+  background:linear-gradient(100deg,#0c1a2acb,#23364ac7);
+  border:1px solid #ab885a;
+  box-shadow:inset 0 0 0 4px #0e1d2d,0 8px 19px #0005;
+  border-radius:2px;
+}
+body[data-scene="costumes"] .gallery-controls :is(select,button){min-height:44px}
+body[data-scene="costumes"] .gallery-filters button{
+  border:1px solid #92734e!important;border-radius:2px;
+  padding:10px 15px;transition:color .2s ease,background .2s ease,transform .2s ease;
+}
+body[data-scene="costumes"] .gallery-filters button.selected,
+body[data-scene="costumes"] .gallery-filters button[aria-pressed="true"]{
+  border-color:#f2d49c!important;color:#152132!important;
+  background:linear-gradient(155deg,#f3ddb0,#b68a50)!important;
+  box-shadow:inset 0 0 0 1px #fff2d4a8,0 2px 12px #b88c4850;
+}
+body[data-scene="costumes"] .gallery-filters button:hover{transform:translateY(-1px)}
+body[data-scene="costumes"] .gallery-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(12px,1.6vw,24px)!important;
+}
+body[data-scene="costumes"] .gallery-tile{
+  position:relative;min-width:0;overflow:hidden;
+  border:1px solid #d0aa77!important;border-radius:3px;
+  background:linear-gradient(145deg,#15273a,#0b1626)!important;
+  box-shadow:inset 0 0 0 5px #101f31,inset 0 0 0 6px #bd98646b,0 16px 26px #0009!important;
+  transition:transform .26s ease,box-shadow .26s ease;
+}
+body[data-scene="costumes"] .gallery-tile::before{
+  content:"";position:absolute;inset:9px;z-index:2;pointer-events:none;
+  border:1px solid #c5a0725c;
+}
+body[data-scene="costumes"] .gallery-tile:hover,
+body[data-scene="costumes"] .gallery-tile:focus-within{
+  transform:translateY(-4px);
+  box-shadow:inset 0 0 0 5px #101f31,inset 0 0 0 6px #edc48d8c,0 20px 36px #000c,0 0 18px #d1a46a27!important;
+}
+body[data-scene="costumes"] .gallery-tile>button{
+  display:grid;place-items:center;overflow:hidden;
+  height:clamp(235px,25vw,395px);
+  background:radial-gradient(ellipse at 55% 40%,#4b5360,#152333 73%)!important;
+}
+body[data-scene="costumes"] .gallery-tile>button img,
+body[data-scene="costumes"] .gallery-tile img{
+  width:100%;height:100%;max-height:100%;
+  object-fit:contain!important;object-position:center;
+  border:0;filter:drop-shadow(0 8px 13px #0008);
+  transition:transform .28s ease,filter .28s ease;
+}
+body[data-scene="costumes"] .gallery-tile>button:is(:hover,:focus-visible) img{
+  transform:scale(1.035);filter:drop-shadow(0 10px 16px #000b) brightness(1.07);
+}
+body[data-scene="costumes"] .gallery-zoom-icon{
+  bottom:16px;right:16px;z-index:3;
+  background:#102137e8;color:#ffddae;border:1px solid #d9b684;
+  min-height:36px;display:grid;place-items:center;
+}
+body[data-scene="costumes"] .gallery-tile-caption{
+  background:linear-gradient(145deg,#162b3f,#091725);
+  border-top:1px solid #c09e6a91;padding:clamp(13px,1.6vw,21px);
+}
+body[data-scene="costumes"] .gallery-tile-caption :is(strong,small,span){overflow-wrap:anywhere}
+body[data-scene="costumes"] .gallery-tile-caption button{
+  min-height:44px;min-width:44px;border-bottom:1px solid #dbb77e;
+}
+body[data-scene="costumes"] .asset-library{max-width:100%;min-width:0}
+@media(max-width:980px){
+  body[data-scene="costumes"] .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  body[data-scene="relationships"] .relation-page,
+  body[data-scene="costumes"] .costume-gallery{width:100%;max-width:100%;min-width:0}
+  body[data-scene="relationships"] .relation-layout{
+    display:flex!important;flex-direction:column!important;
+    gap:11px!important;margin:12px auto!important;padding:11px!important;
+  }
+  body[data-scene="relationships"] .relation-side{
+    width:100%;display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;padding:13px;
+  }
+  body[data-scene="relationships"] .relation-side::before{width:100%}
+  body[data-scene="relationships"] .relation-side h3{flex-basis:100%;margin:2px 0}
+  body[data-scene="relationships"] .relation-person{
+    flex:1 0 auto;max-width:100%;white-space:normal;padding:11px 13px!important;
+  }
+  body[data-scene="relationships"] .relation-main{width:100%;padding:14px!important}
+  body[data-scene="relationships"] .relation-cards{grid-template-columns:1fr;gap:10px}
+  body[data-scene="relationships"] .relation-card::before{display:none}
+  body[data-scene="relationships"] .relation-card{padding:14px!important}
+  body[data-scene="costumes"] .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important}
+  body[data-scene="costumes"] .gallery-tile>button{height:clamp(185px,54vw,265px)}
+  body[data-scene="costumes"] .gallery-zoom-icon{right:8px;bottom:8px;padding:5px 8px;font-size:11px}
+  body[data-scene="costumes"] .gallery-tile-caption{padding:12px 10px;gap:6px}
+  body[data-scene="costumes"] .gallery-tile-caption strong{font-size:clamp(16px,4.3vw,21px)}
+  body[data-scene="costumes"] .gallery-audit{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  body[data-scene="costumes"] .gallery-audit>div{min-width:0;padding:12px 9px}
+  body[data-scene="costumes"] .gallery-controls{padding:12px}
+  body[data-scene="costumes"] .gallery-controls label{width:100%}
+  body[data-scene="costumes"] .gallery-controls select{width:100%}
+  body[data-scene="costumes"] .gallery-filters{gap:6px}
+  body[data-scene="costumes"] .gallery-filters button{flex:1 1 auto;padding:9px 12px}
+}
+@media(max-width:365px){
+  body[data-scene="costumes"] .gallery-grid{grid-template-columns:1fr}
+  body[data-scene="costumes"] .gallery-tile>button{height:320px}
+  body[data-scene="costumes"] .gallery-tile-caption{padding:13px 17px}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-scene="relationships"] :is(.relation-person,.relation-card,.relation-actions button),
+  body[data-scene="costumes"] :is(.gallery-tile,.gallery-tile img,.gallery-filters button){
+    animation:none!important;transition:none!important;transform:none!important;
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "1440": {
+    "errors": []
+  },
+  "1672": {
+    "errors": []
+  },
+  "390": {
+    "errors": [],
+    "readerScrollable": [
+      {
+        "tag": "DIV",
+        "cls": "parchment-scroll-viewport",
+        "scrollHeight": 2465,
+        "clientHeight": 667,
+        "scrollTop": 0
+      }
+    ],
+    "readerScrollTest": {
+      "cls": "parchment-scroll-viewport",
+      "start": 0,
+      "finish": 260,
+      "scrollHeight": 2465,
+      "clientHeight": 667
+    }
+  }
+}

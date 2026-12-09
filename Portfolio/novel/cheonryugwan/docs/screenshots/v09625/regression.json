@@ -1,0 +1,197 @@
+{
+  "routes": [
+    {
+      "scene": "home",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "novel",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "characters",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "relationships",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "costumes",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "world",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "canon",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "history",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "design",
+      "client": 1440,
+      "scroll": 1425,
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440
+    },
+    {
+      "scene": "home",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "novel",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "characters",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "relationships",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "costumes",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "world",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "canon",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "history",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "design",
+      "client": 390,
+      "scroll": 390,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390
+    },
+    {
+      "scene": "home",
+      "client": 320,
+      "scroll": 320,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 320
+    },
+    {
+      "scene": "relationships",
+      "client": 320,
+      "scroll": 320,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 320
+    },
+    {
+      "scene": "costumes",
+      "client": 320,
+      "scroll": 320,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 320
+    },
+    {
+      "scene": "home",
+      "client": 430,
+      "scroll": 430,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 430
+    },
+    {
+      "scene": "relationships",
+      "client": 430,
+      "scroll": 430,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 430
+    },
+    {
+      "scene": "costumes",
+      "client": 430,
+      "scroll": 430,
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 430
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,79 @@
+/* Story/canon typography contract: approved v5.193 style guide v1.1.
+   Effects decorate explicitly tagged declarations, never change the original manuscript. */
+.crg-martial,.crg-ougi{--crg-night:#DDCFAB;--crg-paper:#735726;color:var(--crg-paper);font-family:'Noto Serif KR','Nanum Myeongjo','Batang',serif;text-align:center;line-height:1.8;letter-spacing:.035em;overflow-wrap:anywhere;text-wrap:pretty;margin:.9em auto;position:relative;isolation:isolate}
+.crg-martial{font-weight:680;max-width:100%;padding:.18em .3em;animation:none}
+.crg-martial-common{--crg-night:#DDCFAB;--crg-paper:#735726}
+.crg-martial-ryu{--crg-night:#E1E6ED;--crg-paper:#48576C}
+.crg-martial-paryu{--crg-night:#8DC9ED;--crg-paper:#285C7C}
+.crg-martial-jeolryu{--crg-night:#E77878;--crg-paper:#963C3C}
+.crg-martial-jin{--crg-night:#F34F50;--crg-paper:#9B282B}
+.crg-martial-han{--crg-night:#AF91DF;--crg-paper:#694D87}
+.crg-martial-namgung{--crg-night:#739EFF;--crg-paper:#354F90}
+.crg-martial-quick{font-weight:720;animation:crg-martial-appear .65s ease-out both}
+.crg-martial-death{font-weight:720;animation:crg-martial-appear 1.6s ease-out both}
+.crg-martial-formless{--crg-night:#F4EBD2;--crg-paper:#A0793C;font-weight:750;animation:crg-martial-appear 2s ease-out both}
+.crg-martial-paryu.crg-martial-quick,.crg-martial-paryu.crg-martial-death{animation:crg-martial-appear 1.1s ease-out both}
+.crg-martial-jeolryu.crg-martial-quick,.crg-martial-jeolryu.crg-martial-death{animation:crg-martial-appear .8s ease-out both}
+.antique-book.dark .crg-martial,.parchment-sheet.dark .crg-martial,.crg-diary-index .crg-martial{color:var(--crg-night)}
+.antique-book.dark .crg-martial-quick,.antique-book.dark .crg-martial-death,.antique-book.dark .crg-martial-formless,.parchment-sheet.dark .crg-martial-quick,.parchment-sheet.dark .crg-martial-death,.parchment-sheet.dark .crg-martial-formless{text-shadow:0 0 .65em color-mix(in srgb,var(--crg-night),transparent 70%)}
+@keyframes crg-martial-appear{from{opacity:.68;filter:brightness(.94)}to{opacity:1;filter:brightness(1)}}
+.crg-ougi{max-width:100%;break-inside:avoid;page-break-inside:avoid;padding:1.1em .2em;border-block:1px solid rgba(133,103,51,.22);font-weight:750}
+.crg-ougi p{margin:.15em 0!important;text-align:center!important;line-height:1.9!important}
+.crg-ougi-paryu{--crg-night:#C7E5F9;--crg-paper:#285C7C}
+.crg-ougi-jeolryu{--crg-night:#F2A2A2;--crg-paper:#963C3C}
+.crg-ougi strong{color:var(--crg-paper);font-weight:750;overflow-wrap:anywhere}
+.antique-book.dark .crg-ougi strong,.parchment-sheet.dark .crg-ougi strong{color:var(--crg-night);text-shadow:0 0 .9em color-mix(in srgb,var(--crg-night),transparent 65%)}
+@media (prefers-reduced-motion:no-preference){html[data-crg-motion='on'] .crg-ougi-paryu{animation:crg-martial-appear 2.1s ease-out both}html[data-crg-motion='on'] .crg-ougi-jeolryu{animation:crg-martial-appear 2.8s ease-out both}}
+.crg-emotion{--crg-emotion-night:#D5DFED;--crg-emotion-paper:#48576C;--crg-emotion-font:'Noto Serif KR','Batang',serif;color:var(--crg-emotion-paper);font-family:var(--crg-emotion-font);margin:1.2em auto;padding:.7em .65em;text-align:center;max-width:100%;border-inline:1px solid color-mix(in srgb,var(--crg-emotion-paper),transparent 82%);overflow-wrap:anywhere}
+.crg-emotion .crg-emotion-body{min-width:0}
+.crg-emotion .crg-emotion-body p{font-family:inherit;line-height:1.95;margin:.65em 0;color:inherit;overflow-wrap:anywhere}
+.crg-emotion .crg-emotion-body h1,.crg-emotion .crg-emotion-body h2,.crg-emotion .crg-emotion-body h3{font-family:inherit;color:inherit;font-weight:750}
+.crg-emotion .crg-emotion-ornament{font-family:serif;text-align:center;font-size:.9em;opacity:.72;margin:.25em 0 1.1em;letter-spacing:.06em;user-select:none}
+.crg-emotion .crg-emotion-ornament-end{margin:1.1em 0 .25em}
+.crg-person-seoyul{--crg-emotion-night:#D5DFED;--crg-emotion-paper:#48576C;--crg-emotion-font:'Noto Serif KR','Batang',serif}
+.crg-person-seola{--crg-emotion-night:#BED3F4;--crg-emotion-paper:#405B8A;--crg-emotion-font:'Nanum Myeongjo','Batang',serif}
+.crg-person-hayeon{--crg-emotion-night:#E5A39B;--crg-emotion-paper:#943E3E;--crg-emotion-font:'Noto Serif KR','Batang',serif}
+.crg-person-soyun{--crg-emotion-night:#E9D9B6;--crg-emotion-paper:#866331;--crg-emotion-font:'Nanum Pen Script','Nanum Brush Script','Gaegu','Gungsuh',cursive}
+.crg-person-seorin{--crg-emotion-night:#C9B7E0;--crg-emotion-paper:#694D87;--crg-emotion-font:'Gowun Batang','Batang',serif}
+.crg-person-taegyeong{--crg-emotion-night:#B4D5C3;--crg-emotion-paper:#3E6955;--crg-emotion-font:'Noto Serif KR','Batang',serif}
+.crg-person-yeon{--crg-emotion-night:#BCCDD4;--crg-emotion-paper:#49656D;--crg-emotion-font:'Nanum Myeongjo','Batang',serif}
+.crg-person-neutral{--crg-emotion-night:#DDCFAB;--crg-emotion-paper:#735726;--crg-emotion-font:'Noto Serif KR','Batang',serif}
+.antique-book.dark .crg-emotion,.parchment-sheet.dark .crg-emotion{color:var(--crg-emotion-night);border-inline-color:color-mix(in srgb,var(--crg-emotion-night),transparent 78%)}
+.crg-emotion-poem .crg-emotion-body{text-align:center;white-space:normal}
+.crg-emotion-poem .crg-poem-line{margin:.14em 0;white-space:pre-wrap;line-height:2.15}
+.crg-poem-stanza{height:1.15em}
+.crg-emotion-monologue{font-weight:450;font-style:italic}
+.crg-emotion-quote{font-weight:750}
+.crg-emotion-flashback{filter:saturate(.78)}
+.crg-emotion-ending{border-inline:none;border-top:1px solid color-mix(in srgb,var(--crg-emotion-paper),transparent 76%);padding-top:1.3em}
+.crg-emotion-letter{border:1px solid color-mix(in srgb,var(--crg-emotion-paper),transparent 63%);background:rgba(169,142,91,.055);border-radius:3px}
+.crg-emotion-diary{text-align:left;font-size:1.02em;letter-spacing:.02em;border:1px solid rgba(142,107,54,.19);border-radius:3px;background:repeating-linear-gradient(180deg,rgba(128,104,62,.035) 0,rgba(128,104,62,.035) 1px,transparent 1px,transparent 2.15em),rgba(200,164,95,.05);padding:1em 1.05em}
+.crg-emotion-diary .crg-emotion-ornament{text-align:center}
+.crg-emotion-diary .crg-emotion-body p{text-align:left;line-height:2.05;font-weight:450}
+.crg-emotion-fragment{margin:.35em auto;padding-block:.25em}
+.crg-typing-overlay{position:absolute;left:0;right:0;top:0;pointer-events:none;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:var(--crg-emotion-paper);line-height:inherit}
+.antique-book.dark .crg-typing-overlay,.parchment-sheet.dark .crg-typing-overlay{color:var(--crg-emotion-night)}
+.crg-diary-index{max-width:1280px;margin:auto;padding:3rem 1.5rem 5rem}
+.crg-diary-index-header{text-align:center;padding:2rem 1rem 2.5rem;color:#E9D9B6}
+.crg-diary-index-header small{letter-spacing:.2em;color:#DBC5A2}
+.crg-diary-index-header h1{font-family:'Nanum Myeongjo',serif;font-size:clamp(2rem,4vw,3.2rem);color:#F0DDB3}
+.crg-diary-index-header p{line-height:1.8}
+.crg-diary-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.crg-diary-card{display:flex;flex-direction:column;gap:1rem;text-align:left;padding:1.5rem 1.2rem;background:linear-gradient(155deg,#2A2A24,#141C20);border:1px solid #997A4D;border-radius:8px;color:#E9D9B6;cursor:pointer;min-height:150px}
+.crg-diary-card:hover,.crg-diary-card:focus-visible{outline:2px solid #C8A56A;outline-offset:2px;box-shadow:0 0 25px #C8A56A22}
+.crg-diary-card strong{font-family:'Nanum Myeongjo','Batang',serif;font-size:1.05rem;line-height:1.6}
+.crg-diary-card span,.crg-diary-card small{font-size:.76rem;letter-spacing:.06em}
+.crg-diary-passage button{width:100%;min-height:44px;background:#261F18;color:#E9D9B6;border:1px solid #A88752;border-radius:6px;margin:.7rem 0;font-family:'Nanum Myeongjo',serif;cursor:pointer}
+.crg-energy-panel{padding:1.5rem 1rem;margin-top:1.4rem;border:1px solid #A7875380;border-radius:8px;background:#1B242DD9;color:#E9D9B6}
+.crg-energy-panel h4{font-family:'Nanum Myeongjo',serif;color:#E8C78D;font-size:1.2rem}
+.crg-energy-panel p{line-height:1.8;font-size:.89rem}
+.crg-energy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1.2rem}
+.crg-energy-stage{display:grid;grid-template-columns:minmax(90px,1fr) minmax(50px,1.2fr) 3em 3.8em;align-items:center;gap:.55em;font-size:.82rem}
+.crg-energy-stage strong{font-variant-numeric:tabular-nums;text-align:right}
+.crg-energy-stage small{text-align:right;color:#CCB998}
+.crg-energy-meter{height:.38em;border-radius:99px;background:#4F4D45;overflow:hidden}
+.crg-energy-meter i{display:block;height:100%;background:linear-gradient(90deg,#9FA6C5,#D0AC64);border-radius:inherit}
+@media(max-width:900px){.crg-diary-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.crg-energy-grid{grid-template-columns:1fr}.crg-emotion{padding:.5em .5em}.crg-emotion-diary{padding:.85em .85em}.crg-diary-reader .crg-diary-skip{font-size:.75rem}}
+@media(max-width:540px){.crg-diary-card-grid{grid-template-columns:1fr}.crg-diary-index{padding:1.5rem .9rem 3rem}.crg-emotion .crg-emotion-ornament{font-size:.75em}.crg-energy-stage{grid-template-columns:80px minmax(20px,1fr) 2.8em 3.4em;gap:.3em}.crg-diary-reader .crg-diary-skip{font-size:.7rem}}
+@media(prefers-reduced-motion:reduce){.crg-martial,.crg-ougi,.crg-emotion,.crg-poem-line{animation:none!important;transition:none!important;filter:none!important;text-shadow:none!important}}
+html[data-crg-motion='off'] .crg-martial,html[data-crg-motion='off'] .crg-ougi,html[data-crg-motion='off'] .crg-emotion{animation:none!important;transition:none!important;filter:none!important;text-shadow:none!important}

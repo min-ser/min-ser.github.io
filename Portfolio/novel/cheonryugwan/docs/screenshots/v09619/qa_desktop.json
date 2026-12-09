@@ -1,0 +1,122 @@
+{
+  "routes": [
+    {
+      "scene": "home",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.75",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "novel",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.56",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "characters",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.46",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "relationships",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.46",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "costumes",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.46",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "world",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.56",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "canon",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.46",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "history",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.46",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    },
+    {
+      "scene": "design",
+      "header": [
+        1,
+        0,
+        1655,
+        64
+      ],
+      "ambient": "block",
+      "opacity": "0.46",
+      "petal": "crg-cine-petal-drift",
+      "overflow": -15
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,168 @@
+{
+  "source": "v5.193 real self-contained preview",
+  "sizes": {
+    "390": {
+      "chapters": 26,
+      "diaries": 26,
+      "canon": 32,
+      "routes": [
+        {
+          "route": "home",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "novel",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "diaries",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "characters",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "relationships",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "costumes",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "world",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "canon",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "history",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        },
+        {
+          "route": "design",
+          "overflow": 0,
+          "header": 60,
+          "headerY": 0
+        }
+      ],
+      "chapter25MartialCount": 16,
+      "chapter25PoemCount": 1,
+      "mobileParchment": true,
+      "mobileScroll": 240,
+      "martialColorPaper": "rgb(155, 40, 43)",
+      "diaryCards": 26,
+      "diaryTypingOverlay": 1,
+      "typingSkip": true
+    },
+    "1440": {
+      "chapters": 26,
+      "diaries": 26,
+      "canon": 32,
+      "routes": [
+        {
+          "route": "home",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "novel",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "diaries",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "characters",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "relationships",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "costumes",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "world",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "canon",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "history",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        },
+        {
+          "route": "design",
+          "overflow": 0,
+          "header": 64,
+          "headerY": 0
+        }
+      ],
+      "chapter25MartialCount": 16,
+      "chapter25PoemCount": 1,
+      "bookPages": 60,
+      "bookOversize": 0,
+      "twoFolio": true,
+      "ougiRenderer": true
+    }
+  },
+  "errors": [],
+  "details": {
+    "reducedMotionNoTyping": true,
+    "fallbackRouteCount": 13
+  },
+  "unverified": [
+    "physical iPhone Safari",
+    "live GitHub Actions/Pages deployment",
+    "screenreader end-to-end"
+  ],
+  "assetIntegrity": {
+    "originalAssetCount": 39,
+    "unchanged": 39,
+    "modifiedOrMissing": []
+  }
+}

@@ -1,0 +1,99 @@
+/* 天流館 v0.9.60.28 — responsive performance and accessibility finish.
+   Additive, narrowly scoped: header dimensions remain owned by site-header-canonical,
+   reader layouts remain owned by reader-finish and mobile-parchment.
+   Never transform/translate .shell > .top or any reader text. */
+
+/* An explicit preference in the reader controls now applies to ALL decorative routes.
+   OS reduced-motion is authoritative even if an old saved value is "on". */
+html[data-crg-motion="off"],
+html[data-crg-motion="off"] body{scroll-behavior:auto!important}
+html[data-crg-motion="off"] *,
+html[data-crg-motion="off"] *::before,
+html[data-crg-motion="off"] *::after{
+  animation:none!important;transition:none!important;scroll-behavior:auto!important;
+}
+@media(prefers-reduced-motion:reduce){
+  html,html body{scroll-behavior:auto!important}
+  html *,html *::before,html *::after{
+    animation:none!important;transition:none!important;scroll-behavior:auto!important;
+  }
+}
+/* Keep ambient decorations non-interactive; they never catch a click or focus. */
+.crg-cinema-atmosphere,.crg-cinema-atmosphere *,
+.premium-home-v09612 .crg-home-depth,
+.premium-home-v09612 .crg-home-foreground{
+  pointer-events:none!important;
+}
+
+/* Visible keyboard focus for actual controls, not decorative overlays. */
+body :is(button,a[href],input,select,textarea,[role="button"]):focus-visible{
+  outline:3px solid #ffe6aa!important;
+  outline-offset:3px;
+}
+#main :is(h1,h2,h3,[id^="doc-heading-"]){scroll-margin-top:calc(var(--crg-site-header-height,64px) + 20px)}
+/* The reader's bottom controls can be reached above the iPhone home indicator
+   without moving or changing the global header's measured dimensions. */
+@supports(padding-bottom:env(safe-area-inset-bottom)){
+  @media(max-width:700px){
+    body[data-scene="reader"] :is(.reader-bottom,.reader-chapter-drawer,.reader-preferences){
+      padding-bottom:max(14px,env(safe-area-inset-bottom,0px));
+    }
+    body[data-scene="reader"] .parchment-scroll-viewport{
+      scroll-padding-bottom:max(28px,env(safe-area-inset-bottom,0px));
+    }
+  }
+}
+/* A 44px touch target for the common menu and document controls, including
+   tap devices with no hover capabilities. Avoid altering internal book page glyphs. */
+@media(pointer:coarse){
+  .shell>.top :is(button,.brand),
+  #main :is(.crg-v27-design-filters,.crg-v27-history-actions) button{
+    min-height:44px;
+    touch-action:manipulation;
+  }
+}
+
+/* Mobile composition: keep the moon, primary clouds, three faction crests.
+   Stop extra full-layer filter/background-position animation and shed particles.
+   All essential UI states are unaffected. */
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+  body[data-scene] .crg-cinema-depth-l5{animation:none!important}
+  body[data-scene="home"] .premium-home-v09612 .home-target-scene{animation:none!important}
+  body[data-scene="home"] .premium-home-v09612 .home-target-crest-track{animation:none!important}
+  body[data-scene="home"] .premium-home-v09612 .crg-home-depth-falls{animation:none!important;filter:blur(5px)}
+  body[data-scene="home"] .premium-home-v09612 .crg-home-depth-lantern{animation:none!important}
+  body[data-scene="home"] .premium-home-v09612 .crg-home-depth-moon{animation:none!important}
+  body[data-scene="home"] .premium-home-v09612 .home-target-crest::before{animation:none!important}
+  body[data-scene] .crg-cinema-petal:nth-child(n+4){display:none!important}
+}
+
+/* Resource-constrained mobile / Save-Data devices retain a static, readable
+   artwork composition while the two deepest cloud layers move gently. */
+@media(max-width:820px){
+  html[data-crg-performance="low"] body[data-scene] .crg-cinema-petal:nth-child(n+3),
+  html[data-crg-performance="low"] body[data-scene="home"] .crg-home-foreground i:nth-child(n+2){
+    display:none!important;
+  }
+  html[data-crg-performance="low"] body[data-scene] .crg-cinema-depth-l3,
+  html[data-crg-performance="low"] body[data-scene="home"] .crg-home-depth-fog,
+  html[data-crg-performance="low"] body[data-scene="home"] .crg-home-depth-cloud-near,
+  html[data-crg-performance="low"] body[data-scene="home"] .home-target-crest,
+  html[data-crg-performance="low"] body[data-scene="home"] .home-target-crest::before{
+    animation:none!important;
+  }
+  html[data-crg-performance="low"] body[data-scene="home"] .crg-home-depth-falls{
+    filter:none!important;
+  }
+}
+/* Responsive intermediate widths: preserve native composition and constrain
+   expensive offscreen blur work. Do not touch the reader or header geometry. */
+@media(min-width:701px) and (max-width:1024px){
+  body[data-scene="home"] .crg-home-depth-falls{filter:blur(6px)}
+}
+
+/* Reading sessions have no ambient CSS animation, including offscreen layers
+   left over from a previous route. This also prevents GPU wake-ups while reading. */
+body[data-scene="reader"] .crg-cinema-atmosphere,
+body[data-scene="reader"] .crg-cinema-atmosphere *{
+  animation:none!important;transition:none!important;
+}

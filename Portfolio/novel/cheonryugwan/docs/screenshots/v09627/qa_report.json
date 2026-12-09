@@ -1,0 +1,93 @@
+{
+  "version": "0.9.60.27",
+  "scope": "public web UI history; design target gallery; common interactive states; header/reader exclusions",
+  "baseline": "0.9.60.26",
+  "browser": "Chromium via Playwright page.set_content using same-source embedded preview (direct file URL was blocked)",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 720
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 430,
+      "height": 932
+    },
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 1672,
+      "height": 940
+    }
+  ],
+  "routes": [
+    "home",
+    "novel",
+    "characters",
+    "relationships",
+    "costumes",
+    "world",
+    "canon",
+    "history",
+    "design"
+  ],
+  "tested_combinations": 45,
+  "horizontal_overflow": 0,
+  "javascript_errors": 0,
+  "header": [
+    {
+      "width": 320,
+      "y": 0,
+      "height": 60
+    },
+    {
+      "width": 390,
+      "y": 0,
+      "height": 60
+    },
+    {
+      "width": 430,
+      "y": 0,
+      "height": 60
+    },
+    {
+      "width": 1440,
+      "y": 0,
+      "height": 64
+    },
+    {
+      "width": 1672,
+      "y": 0,
+      "height": 64
+    }
+  ],
+  "history_records": 4,
+  "design_sheets_all": 7,
+  "design_sheets_home": 2,
+  "design_sheets_reader": 4,
+  "image_dialog_open_close": true,
+  "keyboard_focus_visible": true,
+  "reduced_motion": {
+    "no_preference": "crg-v27-content-enter",
+    "reduce": "none"
+  },
+  "reader": {
+    "desktop": "spread structure present",
+    "mobile": "scrollTop 220px"
+  },
+  "no_js_fallback_screens": 12,
+  "assets_unchanged_sha256": 39,
+  "static_check": "passed",
+  "integration": "passed (public fixture only)",
+  "viewport_static": "passed",
+  "target_vs_actual_design": "not checked - no approved history/design target art in current source",
+  "real_iphone_safari": "not tested",
+  "novel_source": "not synchronized in QA fixture",
+  "github_pages": "not deployed or verified",
+  "outstanding_relationship_canon": true
+}

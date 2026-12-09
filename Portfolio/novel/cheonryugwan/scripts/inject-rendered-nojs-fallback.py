@@ -11,8 +11,8 @@ PREVIEW=BASE/'publishing/all-pages-preview.html'
 html_source=PREVIEW.read_text(encoding='utf8')
 marker='<!-- CRG_RENDERED_NOJS_FALLBACK_INSERTION -->'
 assert marker in html_source
-routes=['home','novel','characters','relationships','costumes','world','canon','history','design']
-labels={'home':'홈','novel':'소설','characters':'캐릭터 설정','relationships':'관계·감정','costumes':'의상·일러스트','world':'세계관·무학','canon':'통합 설정집','history':'개정 기록','design':'디자인 시안','reader':'원고 읽기','character-profile':'인물 상세','document':'설정 문서'}
+routes=['home','novel','diaries','characters','relationships','costumes','world','canon','history','design']
+labels={'home':'홈','novel':'소설','diaries':'소윤의 일기','characters':'캐릭터 설정','relationships':'관계·감정','costumes':'의상·일러스트','world':'세계관·무학','canon':'통합 설정집','history':'개정 기록','design':'디자인 시안','reader':'원고 읽기','character-profile':'인물 상세','document':'설정 문서'}
 views={}
 with sync_playwright() as p:
  b=p.chromium.launch(headless=True,executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking'])
@@ -21,7 +21,7 @@ with sync_playwright() as p:
  page.wait_for_function('document.body.dataset.scene==="home" && document.querySelector(".home-target-routes")',timeout=30000)
  for route in routes:
   if route!='home':
-   page.locator(f'.nav button[data-go="{route}"]').click(timeout=15000)
+   (page.locator('[data-go="diaries"]').first if route=='diaries' else page.locator(f'.nav button[data-go="{route}"]')).click(timeout=15000)
    page.wait_for_function('(route)=>document.body.dataset.scene===route',arg=route,timeout=15000)
   views[route]=page.locator('#main').inner_html()
  # first accessible novel and character profile from the same source renderer
@@ -51,7 +51,7 @@ def linkify(markup):
    return '<a class="crg-preview-static-action" href="#'+match.group(1)+'">'+body+'</a>'
   if 'data-character=' in attrs: return '<a class="crg-preview-static-action" href="#character-profile">'+body+'</a>'
   if 'data-library-open=' in attrs: return '<a class="crg-preview-static-action" href="#reader">'+body+'</a>'
-  if 'data-doc=' in attrs: return '<a class="crg-preview-static-action" href="#'+('reader' if 'chapter-' in attrs or 'novel' in attrs else 'document')+'">'+body+'</a>'
+  if 'data-doc=' in attrs: return '<a class="crg-preview-static-action" href="#'+('reader' if 'chapter-' in attrs or 'diary-' in attrs or 'novel' in attrs else 'document')+'">'+body+'</a>'
   if 'data-canon-back' in attrs or 'data-return-doc' in attrs: return '<a class="crg-preview-static-action" href="#canon">'+body+'</a>'
   if 'data-reader-back' in attrs or 'data-back-to-novel' in attrs: return '<a class="crg-preview-static-action" href="#novel">'+body+'</a>'
   # buttons with JS-only actions show content but do not pretend functionality
@@ -79,7 +79,7 @@ css='''<style>
  .crg-nojs-preview-note{margin:0;padding:6px 13px;text-align:center;background:#392719;color:#ffdda3;font-size:11px;line-height:1.4}
 }
 </style>'''
-fragment='<noscript>'+css+'<div class="crg-rendered-nojs-pages-wrapper"><p class="crg-nojs-preview-note">전체 화면 동일 소스 검수본 · JavaScript가 꺼져 있어 저장된 실제 앱 화면을 표시합니다. 검수용 예시 자료이며 운영 원고가 아닙니다.</p><nav class="crg-rendered-nojs-nav" aria-label="전체 메뉴 (스크립트 미사용)">'+nav+'</nav><div class="crg-rendered-nojs-pages">'+sections+'</div></div></noscript>'
+fragment='<noscript>'+css+'<div class="crg-rendered-nojs-pages-wrapper"><p class="crg-nojs-preview-note">전체 화면 동일 소스 검수본 · JavaScript가 꺼져 있어 저장된 실제 앱 화면을 표시합니다. v5.193 ZIP에 포함된 확정 원고 스냅샷을 동일 앱 화면에서 확인합니다. GitHub Pages 배포 여부는 별도 검증입니다.</p><nav class="crg-rendered-nojs-nav" aria-label="전체 메뉴 (스크립트 미사용)">'+nav+'</nav><div class="crg-rendered-nojs-pages">'+sections+'</div></div></noscript>'
 html_source=html_source.replace(marker,fragment)
 PREVIEW.write_text(html_source,encoding='utf8')
 (BASE/'publishing/rendered-route-inventory.json').write_text(json.dumps({'routes':list(views),'engine':'Same app.js render() DOM capture; no additional UI implementation','preview_bytes':PREVIEW.stat().st_size},ensure_ascii=False,indent=2))

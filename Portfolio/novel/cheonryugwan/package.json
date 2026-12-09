@@ -1,14 +1,14 @@
 {
   "name": "cheonryugwan-novel-archive",
   "private": true,
-  "version": "0.9.60.18",
+  "version": "0.9.60.28",
   "type": "module",
   "scripts": {
     "dev": "node scripts/sync-source.mjs && node scripts/dev.mjs",
     "build": "node scripts/sync-source.mjs && node scripts/build.mjs",
     "preview": "node scripts/dev.mjs",
     "sync:local": "node scripts/build-novel.mjs .novel-source/CHEONRYUGWAN static",
-    "check": "node scripts/preflight.mjs && node --check app.js && node --check scripts/build-novel.mjs && node --check scripts/dev.mjs && node --check scripts/build.mjs && node --check scripts/sync-source.mjs && node --check scripts/verify-dist.mjs && node --check scripts/build-reference-preview.mjs && node --check scripts/test-layout.mjs && npm run test:styles && npm run audit:css && node scripts/test-archive-unified.mjs && npm run test:css-duplicates && npm run test:css-ownership",
+    "check": "node scripts/preflight.mjs && node --check app.js && node --check scripts/build-novel.mjs && node --check scripts/dev.mjs && node --check scripts/build.mjs && node --check scripts/sync-source.mjs && node --check scripts/verify-dist.mjs && node --check scripts/build-reference-preview.mjs && node --check scripts/test-layout.mjs && npm run test:styles && npm run audit:css && node scripts/test-archive-unified.mjs && npm run test:css-duplicates && npm run test:css-ownership && npm run test:cinematic && npm run test:layout-effects && npm run test:characters && npm run test:relations-gallery && npm run test:world-canon && npm run test:ui-finish && npm run test:performance-accessibility && npm run test:canon-v5193",
     "verify:dist": "node scripts/verify-dist.mjs dist",
     "test:integration": "node scripts/test-integration.mjs",
     "test:preview": "node scripts/build-reference-preview.mjs",
@@ -20,6 +20,14 @@
     "audit:css": "node scripts/audit-css.mjs",
     "test:design-system": "node scripts/test-archive-unified.mjs",
     "test:css-duplicates": "node scripts/test-css-duplicates.mjs",
-    "test:css-ownership": "node scripts/test-css-ownership.mjs"
+    "test:css-ownership": "node scripts/test-css-ownership.mjs",
+    "test:cinematic": "node scripts/test-cinematic-v09619.mjs",
+    "test:layout-effects": "node scripts/test-layout-effects-v09620.mjs",
+    "test:characters": "node scripts/test-character-finish-v09624.mjs",
+    "test:relations-gallery": "node scripts/test-relations-gallery-v09625.mjs",
+    "test:world-canon": "node scripts/test-world-canon-v09626.mjs",
+    "test:ui-finish": "node scripts/test-site-ui-finish-v09627.mjs",
+    "test:performance-accessibility": "node scripts/test-performance-accessibility-v09628.mjs",
+    "test:canon-v5193": "node scripts/test-canon-v5193.mjs"
   }
 }

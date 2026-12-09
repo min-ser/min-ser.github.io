@@ -1,0 +1,78 @@
+{
+  "results": [
+    {
+      "w": 360,
+      "headerBefore": {
+        "x": 1,
+        "y": 0,
+        "width": 358,
+        "height": 60
+      },
+      "headerAfter": {
+        "x": 1,
+        "y": 0,
+        "width": 358,
+        "height": 60
+      },
+      "error": [],
+      "overflow": 0,
+      "opened": true,
+      "mode": {
+        "scroll": false,
+        "reader": "",
+        "body": "reading-mode"
+      }
+    },
+    {
+      "w": 390,
+      "headerBefore": {
+        "x": 1,
+        "y": 0,
+        "width": 388,
+        "height": 60
+      },
+      "headerAfter": {
+        "x": 1,
+        "y": 0,
+        "width": 388,
+        "height": 60
+      },
+      "error": [],
+      "overflow": 0,
+      "opened": true,
+      "mode": {
+        "scroll": false,
+        "reader": "",
+        "body": "reading-mode"
+      }
+    },
+    {
+      "w": 430,
+      "headerBefore": {
+        "x": 1,
+        "y": 0,
+        "width": 428,
+        "height": 60
+      },
+      "headerAfter": {
+        "x": 1,
+        "y": 0,
+        "width": 428,
+        "height": 60
+      },
+      "error": [],
+      "overflow": 0,
+      "opened": true,
+      "mode": {
+        "scroll": false,
+        "reader": "",
+        "body": "reading-mode"
+      }
+    }
+  ],
+  "reduced": {
+    "petal": "none",
+    "mist": "none",
+    "crest": "none"
+  }
+}

@@ -7,6 +7,18 @@ const target=path.join(root,'static');
 // Never leave a stale successful export behind after a failed sync.
 fs.rmSync(path.join(root,'dist'),{recursive:true,force:true});
 const override=process.env.NOVEL_SOURCE_DIR;
+// The downloadable ZIP includes a verified, approved v5.193 source snapshot in static/content.json.
+// Local offline builds may reuse it, but CI MUST use its authenticated NOVEL checkout.
+if(!override&&process.env.CI!=='true'&&process.env.NOVEL_FORCE_REMOTE!=='1'){
+ try{
+  const manifest=JSON.parse(fs.readFileSync(path.join(target,'content.json'),'utf8'));
+  if(manifest.audit?.sourceVersion==='v5.193'&&manifest.audit?.academyChapters===26&&manifest.audit?.diaries===26&&manifest.syncStatus!=='failed'){
+   console.log(`[NOVEL] v5.193 verified bundled snapshot used (26 chapters, 26 diaries). NOVEL_FORCE_REMOTE=1 or NOVEL_SOURCE_DIR for a fresh checkout.`);
+   process.exit(0);
+  }
+ }catch{}
+}
+
 // CI must consume the already authenticated checkout; never silently re-clone a private repository.
 if(process.env.CI==='true'&&!override){
  console.error('[NOVEL] CI 환경에서 NOVEL_SOURCE_DIR이 비어 있습니다. Checkout NOVEL content 및 env 전달을 확인하세요.');

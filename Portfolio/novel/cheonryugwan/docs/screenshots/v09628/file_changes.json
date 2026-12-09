@@ -1,0 +1,116 @@
+{
+  "changed": [
+    {
+      "path": "Portfolio/novel/cheonryugwan/index.html",
+      "before": "60d65b4f52f66683cc37118f9db98337281e5bd1e25960bf071d24b846c3945e",
+      "after": "00fa870a3656a5efbabdceb49b99d5c250090023b84a85d90864bdaabdee0d70"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/package.json",
+      "before": "792517c5968e1d2186c10bab62df1350cf74263dca00e7a4e0c9f8fa23118ac9",
+      "after": "e7434c34f4f7eed9212d883ea1a0b2b25886baa10fa506f74689d26638f73e94"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/app.js",
+      "before": "593b70d296c57b3fb3f9e003e82d2846d16f86754688d5fed069f24f55424ffb",
+      "after": "e720db8e7803775fd7f49975f712cedeeff65807809cf28c445d38034f257f4f"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/package-lock.json",
+      "before": "6df32f33d683277872810d8628fc853d1fe66291aca02bd4027d9ecd0b605b0b",
+      "after": "f695eeaca3d33945acc69e9164624b72ee995e162a9eb12c6824c99732cbb319"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/scripts/build-full-site-preview.py",
+      "before": "60f97b0bc4548c656e943907313bc49eb9de6f94df779f3dd4c6b2e70f7cac21",
+      "after": "64f51a8f3f4e2f9d7fb536401d3fd3310963d3f5349dcddb68ce8f739be69d05"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/CHEONRYUGWAN_CINEMATIC_ROADMAP_v0.9.60.20-29.md",
+      "before": "d320f3e0b6d1e5ac3a14b8300a7f42d7785fc914760c165340eafe889879b5b9",
+      "after": "ddc6c9c3a96750bc474ded2e90b11bf78c09d554bc7d2b7104edd0b48e2d0c5d"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/publishing/rendered-route-inventory.json",
+      "before": "cb4ff63dc0621dd4bdfb1a48b1bbd754cb1a86af553f6428dfa77f82006a985a",
+      "after": "96127b379d31057e8d1c2d9aa6c01b4d892a0caef539dc2787846c707cd545af"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/publishing/all-pages-preview.html",
+      "before": "464b797ce50b6c1bc043f0b1d57fa3748180495ba93387999388f306f5e96483",
+      "after": "67cfc0038cefa1929d6c523e43273b8055dbfbf8596e8d26f1d7e4a5f5f29134"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/publishing/preview-source-manifest.json",
+      "before": "82b91927ff8f08cc916738bdaee93c2207e676a94a16214b218774a652273e5e",
+      "after": "c09e33eb11ebef214569fb39190f7292c215b1167cdf7219ad3fc24e8d261c69"
+    }
+  ],
+  "added": [
+    {
+      "path": "Portfolio/novel/cheonryugwan/CHEONRYUGWAN_CHECKLIST_v0.9.60.28.md",
+      "hash": "62fc9250fb70c6d26350dab694bc795f3a25d48f765166889e68073aefae6a48"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/scripts/test-performance-accessibility-v09628.mjs",
+      "hash": "39cd83c6347d0479be316b57aab964ade0eb367f3c29232f7dd1f840bd670264"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/scripts/qa-v09628-browser.py",
+      "hash": "a97915da9238e14ea2a4f602eddd55b856a872518ee3ccde151a5bb8d499afd8"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/CHANGELOG_v0.9.60.28.md",
+      "hash": "174af2db133e909cda635a737f13fc165728d7b7984e110a5db00319e098ec8a"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/CHECKLIST_v0.9.60.28.md",
+      "hash": "62fc9250fb70c6d26350dab694bc795f3a25d48f765166889e68073aefae6a48"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/desktop_before_after.png",
+      "hash": "23ab234bdca06a01f85f21c505c7fd7105e1f58eca7169a4527fdc0e11a7a426"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/mobile_before_after.png",
+      "hash": "2433b52b3ae3f310759e9e4993cf5e25241a190aab36f494956d20713a296ec8"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/home_390_after.png",
+      "hash": "a5571d8a68e4b8155a6ba0563f62d8de12267832bc05f4ce968317e45bf5e2e3"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/home_390_before.png",
+      "hash": "b670ba32ea02fc72c7a30852559554911e0a7a4cfc35a4d38782835bdf7e6dd2"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/qa_report.json",
+      "hash": "bb4b78fec269bd72e360459b038c7f00c70e202db4f88f5602b714b455488a73"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/home_1440_after.png",
+      "hash": "74e875eeb9f9f2d90eb1a933feda1761ce52f1e8e7a34efefa400171e02b8b41"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/QA_README.md",
+      "hash": "3bd048459539ec7a177909740500ef18900ddb16838eece7bb0394c46e9c5ba1"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/official_home_vs_actual.png",
+      "hash": "2ce1ebd03f5a7266cfe572f6e3a211d9f8fbdbc70e57870e57a278d94172bf9d"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/performance_report.json",
+      "hash": "d232b544f0554edef5e0c10461ee7e40589f918667ee3856e1ba7bef045d32dc"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/docs/screenshots/v09628/home_1440_before.png",
+      "hash": "ebce9d7fd387510243724914091eea41b0bc3863672f0ddec633ce881e940996"
+    },
+    {
+      "path": "Portfolio/novel/cheonryugwan/static/assets/performance-accessibility-v09628.css",
+      "hash": "872b4c9c8ba84d8a13291edd6aed0270555a119860eaa221ac740bff01c05e1d"
+    }
+  ],
+  "removed": []
+}

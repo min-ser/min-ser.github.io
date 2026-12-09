@@ -1,0 +1,217 @@
+/*
+ * 《천류관 Novel Archive》 v0.9.60.22 — Novel Library Cinematic Finish
+ * Scope: novel route only. Official art + original manuscript DOM retained.
+ * Header, reader and home keep their established ownership.
+ * 3-column desktop / intentionally reordered mobile, no screenshot used as UI.
+ */
+body[data-scene="novel"] {
+ --crg-library-light: #f6d8a2;
+ --crg-library-brass: #b9894d;
+ --crg-library-edge: rgba(245,202,133,.76);
+}
+body[data-scene="novel"] .cinema-library {
+ isolation:isolate!important;
+ perspective:1400px;
+}
+/* Cinematic L5 moonlight + L3 atmospheric fog stay behind the DOM controls. */
+body[data-scene="novel"] .cinema-library-glow {
+ isolation:isolate;
+ overflow:hidden;
+}
+body[data-scene="novel"] .cinema-library-glow::before,
+body[data-scene="novel"] .cinema-library-glow::after {
+ content:"";
+ position:absolute;
+ display:block;
+ pointer-events:none;
+}
+body[data-scene="novel"] .cinema-library-glow::before {
+ inset:-12% -12% 26%;
+ z-index:0;
+ background:
+   radial-gradient(ellipse 26% 38% at 84% 10%,rgba(211,231,255,.22),transparent 78%),
+   radial-gradient(ellipse 22% 36% at 58% 38%,rgba(255,203,128,.13),transparent 76%),
+   linear-gradient(118deg,transparent 24%,rgba(221,211,187,.07) 48%,transparent 68%);
+ mix-blend-mode:screen;
+ opacity:.73;
+}
+body[data-scene="novel"] .cinema-library-glow::after {
+ left:-14%;right:-14%;bottom:-2%;
+ height:35%;
+ z-index:1;
+ background:
+   url("mist-layer.svg") 0% 87%/115% 90% no-repeat,
+   linear-gradient(0deg,rgba(3,12,23,.21),transparent 70%);
+ opacity:.21;
+ filter:blur(2px);
+}
+/* A credible framed archive: gilt thread on dark lacquer, fine grain, warm corners. */
+body[data-scene="novel"] .cinema-library-panel {
+ background:
+   repeating-linear-gradient(135deg,rgba(235,195,123,.013) 0 2px,transparent 2px 7px),
+   radial-gradient(ellipse 110% 45% at 50% -10%,rgba(229,175,99,.085),transparent 80%),
+   linear-gradient(150deg,#132237f7,#071628fa 48%,#0c1c2df7 100%)!important;
+ border-color:#d5a875!important;
+ box-shadow:
+   inset 0 0 0 2px #061120,
+   inset 0 0 0 4px rgba(244,203,137,.76),
+   inset 0 0 0 7px #071526,
+   inset 0 0 0 8px rgba(171,120,55,.5),
+   inset 0 0 19px rgba(209,162,90,.06),
+   0 20px 37px rgba(0,4,12,.74)!important;
+}
+/* A quiet golden polished spine and heavier ground contact, no simulated new book asset. */
+body[data-scene="novel"] .cinema-book-scene {
+ filter:
+   drop-shadow(0 25px 12px rgba(0,2,8,.80))
+   drop-shadow(9px 8px 12px rgba(0,2,8,.46))!important;
+ transform:translate3d(0,0,0);
+}
+body[data-scene="novel"] .cinema-reference-cover {
+ filter:contrast(1.08) saturate(1.10) brightness(1.025)
+ drop-shadow(8px 15px 13px rgba(0,0,0,.62))!important;
+}
+body[data-scene="novel"] .cinema-book-cover {
+ isolation:isolate;
+}
+body[data-scene="novel"] .cinema-book-cover::after {
+ display:block!important;
+ content:""!important;
+ pointer-events:none!important;
+ position:absolute!important;
+ inset:3.3% 5.5% 4.8% 8%!important;
+ z-index:3!important;
+ background:
+    linear-gradient(111deg,transparent 19%,rgba(255,234,186,.015) 32%,rgba(255,221,149,.11) 45%,transparent 54%),
+    linear-gradient(90deg,rgba(255,229,159,.16) 0%,transparent 8%,transparent 95%,rgba(255,232,188,.12) 100%);
+ mix-blend-mode:screen;
+ border-radius:3px 7px 9px 2px;
+ opacity:.43!important;
+ transform:none!important;
+ box-shadow:none!important;
+ filter:none!important;
+}
+/* Lantern glow gently kisses the book and left chapter panel. */
+body[data-scene="novel"] .cinema-stage-lantern {
+ will-change:filter;
+ filter:drop-shadow(0 0 11px rgba(239,177,75,.8))
+ drop-shadow(0 7px 12px rgba(0,0,0,.75))!important;
+}
+body[data-scene="novel"] .cinema-stage-lantern::before {
+ content:"";
+ position:absolute;
+ width:210%;height:180%;
+ left:-55%;top:-32%;
+ border-radius:50%;
+ background:radial-gradient(ellipse,rgba(255,177,76,.22),rgba(255,146,65,.08) 37%,transparent 74%);
+ filter:blur(12px);
+ pointer-events:none;
+ z-index:-1;
+ opacity:.65;
+}
+body[data-scene="novel"] .cinema-library-center::before {
+ background:
+   radial-gradient(ellipse 55% 65% at 50% 42%,rgba(244,188,105,.18),transparent 82%),
+   radial-gradient(ellipse 70% 24% at 50% 89%,rgba(0,0,0,.35),transparent 90%)!important;
+}
+body[data-scene="novel"] .cinema-library-center > h1 {
+ color:#f6d49e!important;
+ -webkit-text-fill-color:#f6d49e!important;
+ text-shadow:0 2px 2px #000,0 3px 10px #01050d,0 0 19px rgba(245,190,96,.25)!important;
+}
+body[data-scene="novel"] .cinema-info-landscape {
+ border:1px solid rgba(217,166,93,.82)!important;
+ box-shadow:0 0 0 4px #081626,0 0 0 5px rgba(226,179,109,.44),0 6px 12px rgba(0,0,0,.36)!important;
+ filter:contrast(1.055) saturate(1.09);
+}
+body[data-scene="novel"] .cinema-volume,
+body[data-scene="novel"] .cinema-chapter,
+body[data-scene="novel"] .cinema-read-button {
+ transition:box-shadow .25s ease,background-color .25s ease,filter .25s ease,transform .25s ease;
+}
+body[data-scene="novel"] .cinema-volume:focus-visible,
+body[data-scene="novel"] .cinema-chapter:focus-visible,
+body[data-scene="novel"] .cinema-read-button:focus-visible,
+body[data-scene="novel"] .cinema-cover-hitarea:focus-visible {
+ outline:3px solid #fff0bd!important;outline-offset:3px!important;
+}
+@media (hover:hover) and (pointer:fine) {
+ body[data-scene="novel"] .cinema-book-scene:hover .cinema-reference-cover {
+   filter:contrast(1.08) saturate(1.15) brightness(1.075)
+   drop-shadow(9px 19px 16px rgba(0,0,0,.71))!important;
+ }
+ body[data-scene="novel"] .cinema-chapter:hover,
+ body[data-scene="novel"] .cinema-volume:hover {
+   background-color:rgba(199,150,78,.11)!important;
+   box-shadow:inset 2px 0 rgba(249,208,143,.54),0 0 11px rgba(191,140,70,.10);
+ }
+ body[data-scene="novel"] .cinema-read-button:hover:not(:disabled) {
+   filter:brightness(1.12) drop-shadow(0 0 8px rgba(237,181,100,.35));
+ }
+}
+@keyframes crg22-library-moonlight {
+ 0%,100%{opacity:.57;transform:translate3d(-1%,0,0)}
+ 50%{opacity:.82;transform:translate3d(1%,0,0)}
+}
+@keyframes crg22-library-fog {
+ 0%{transform:translate3d(-1.8%,0,0);opacity:.17}
+ 50%{transform:translate3d(1%,.5%,0);opacity:.24}
+ 100%{transform:translate3d(2%,0,0);opacity:.17}
+}
+@keyframes crg22-library-glint {
+ 0%,100%{opacity:.36}
+ 50%{opacity:.58}
+}
+@keyframes crg22-library-lantern {
+ 0%,100%{opacity:.48}
+ 45%{opacity:.7}
+ 65%{opacity:.57}
+}
+@media (prefers-reduced-motion:no-preference) {
+ body[data-scene="novel"] .cinema-library-glow::before {
+   animation:crg22-library-moonlight 18s ease-in-out infinite;
+ }
+ body[data-scene="novel"] .cinema-library-glow::after {
+   animation:crg22-library-fog 30s ease-in-out infinite alternate;
+ }
+ body[data-scene="novel"] .cinema-book-cover::after {
+   animation:crg22-library-glint 12s ease-in-out infinite;
+ }
+ body[data-scene="novel"] .cinema-stage-lantern::before {
+   animation:crg22-library-lantern 8s ease-in-out infinite;
+ }
+}
+@media (max-width:980px) {
+ body[data-scene="novel"] .cinema-library-glow::after{opacity:.16}
+ body[data-scene="novel"] .cinema-book-scene{
+  filter:drop-shadow(5px 17px 12px rgba(0,2,8,.75))!important;
+ }
+ body[data-scene="novel"] .cinema-library-panel{
+  box-shadow:inset 0 0 0 2px #061120,inset 0 0 0 4px rgba(244,203,137,.67),0 15px 28px #01050eaa!important;
+ }
+}
+@media (max-width:680px) {
+ body[data-scene="novel"] .cinema-library,
+ body[data-scene="novel"] .cinema-library-inner {
+   width:100%!important;max-width:100%!important;box-sizing:border-box!important;
+ }
+ body[data-scene="novel"] .cinema-library-glow::before {
+  opacity:.32;
+ }
+ body[data-scene="novel"] .cinema-library-glow::after {
+  opacity:.09;
+  height:20%;
+ }
+ body[data-scene="novel"] .cinema-book-cover::after {opacity:.24!important}
+ body[data-scene="novel"] .cinema-library-panel {min-width:0!important}
+ body[data-scene="novel"] .cinema-info-facts dd {overflow-wrap:anywhere}
+}
+@media (prefers-reduced-motion:reduce) {
+ body[data-scene="novel"] .cinema-library-glow::before,
+ body[data-scene="novel"] .cinema-library-glow::after,
+ body[data-scene="novel"] .cinema-stage-lantern,
+ body[data-scene="novel"] .cinema-stage-lantern::before,
+ body[data-scene="novel"] .cinema-book-cover::after {
+  animation:none!important;transition:none!important;
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "0.9.60.23",
+  "scope": "reader finish + regression",
+  "npm_check": "pass",
+  "integration": "pass",
+  "viewport_static": "pass",
+  "browser": "Chromium local inline preview with demo fixture, no production sync",
+  "routes_pc": 9,
+  "routes_mobile": 9,
+  "header_y_delta": 0,
+  "header_pc_px": 64,
+  "header_mobile_px": 60,
+  "horiz_overflow_px": 0,
+  "js_page_errors": 0,
+  "reader_pc": {
+    "left_leaf": "visible",
+    "right_leaf": "visible",
+    "each_leaf_width_px": 582,
+    "page_turn": "2/4 -> 4/4",
+    "bookmark_saved": true,
+    "bookmark_jump_enabled": true,
+    "restore_page": "4/4"
+  },
+  "reader_mobile": {
+    "scroll_height": 2465,
+    "client_height": 667,
+    "scroll_top_test": 240,
+    "scroll_restore": 340,
+    "progress_after_scroll": "13%",
+    "reader_settings": "open/close pass",
+    "chapter_drawer": "open pass",
+    "chapter_transition": "chapter 1 -> chapter 5"
+  },
+  "no_js_fallback_routes": 12,
+  "target_compare": "docs/design/reader-main.png versus 1440px actual Chromium screenshot",
+  "pending": [
+    "actual iPhone Safari and ChatGPT iOS file viewer",
+    "low-end device FPS and accessibility",
+    "private min-ser/NOVEL production data checkout",
+    "GitHub Pages deployment",
+    "user final approval"
+  ]
+}

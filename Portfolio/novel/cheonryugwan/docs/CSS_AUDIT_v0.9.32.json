@@ -121,41 +121,41 @@
   },
   {
     "file": "home-v0928.css",
-    "bytes": 33794,
-    "important": 79,
-    "selectorRepetitions": 44,
+    "bytes": 48200,
+    "important": 89,
+    "selectorRepetitions": 56,
     "mostRepeated": [
       [
         ".premium-home-v09612 .home-target-crest-stage",
-        10
+        13
+      ],
+      [
+        "50%",
+        12
       ],
       [
         ".premium-home-v09612 .home-target-route",
+        10
+      ],
+      [
+        "0%,100%",
         9
       ],
       [
         ".premium-home-v09612 .home-target-intro",
-        7
-      ],
-      [
-        ".premium-home-v09612 .home-target-lower",
-        7
+        8
       ],
       [
         ".premium-home-v09612 .home-target-intro h1",
-        6
+        8
+      ],
+      [
+        ".premium-home-v09612 .home-target-lower",
+        8
       ],
       [
         ".premium-home-v09612 .home-target-panel",
-        6
-      ],
-      [
-        ".premium-home-v09612 .home-target-footnote",
-        6
-      ],
-      [
-        ".premium-home-v09612 .home-target-routes",
-        6
+        7
       ]
     ]
   },

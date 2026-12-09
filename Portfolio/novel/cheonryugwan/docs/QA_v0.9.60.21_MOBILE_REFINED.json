@@ -1,0 +1,76 @@
+{
+  "version": "0.9.60.21",
+  "kind": "same-version-mobile-refinement",
+  "source_previous": "v0.9.60.21_HOME_CLOUD_PASS",
+  "viewport_widths": [
+    320,
+    360,
+    375,
+    390,
+    430
+  ],
+  "mobile_full_width": {
+    "320": {
+      "viewport": 320,
+      "document_scroll_width": 320,
+      "shell_width": 320,
+      "hero_height": 470.03
+    },
+    "360": {
+      "viewport": 360,
+      "document_scroll_width": 360,
+      "shell_width": 360,
+      "hero_height": 489.5
+    },
+    "375": {
+      "viewport": 375,
+      "document_scroll_width": 375,
+      "shell_width": 375,
+      "hero_height": 501.28
+    },
+    "390": {
+      "viewport": 390,
+      "document_scroll_width": 390,
+      "shell_width": 390,
+      "hero_height": 516.09
+    },
+    "430": {
+      "viewport": 430,
+      "document_scroll_width": 430,
+      "shell_width": 430,
+      "hero_height": 542.3
+    }
+  },
+  "pc_viewport": 1440,
+  "menu_routes_pass": 9,
+  "header_mobile_px": 60,
+  "header_pc_px": 64,
+  "header_offset_delta_px": 0,
+  "nojs_routes": 12,
+  "mobile_reader_scroll": {
+    "scroll": 250,
+    "total": 2465,
+    "client": 667
+  },
+  "pc_reader_pages": [
+    "book-leaf left-leaf",
+    "book-leaf right-leaf",
+    "book-spine",
+    "book-flip-sheet",
+    "book-opening-art"
+  ],
+  "cloud_positions_observed": [
+    "12% 9%, 96% 18%, 50% 50%, 50% 50%",
+    "12.0393% 9.00281%, 95.9537% 17.9972%, 50% 50%, 50% 50%"
+  ],
+  "reduced_motion_animation": "none",
+  "js_errors": 0,
+  "preserved_original_image_assets": 26,
+  "changed_original_images": [],
+  "limitations": [
+    "Actual iPhone Safari / ChatGPT native HTML file viewer not available for direct testing",
+    "Official visual target approval not complete",
+    "NOVEL deployment data not synced",
+    "Low-end device FPS not measured"
+  ]
+}

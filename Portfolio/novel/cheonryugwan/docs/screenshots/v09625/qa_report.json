@@ -1,0 +1,60 @@
+{
+  "files": "/mnt/data/cheonryugwan_work_v09625/Portfolio/novel/cheonryugwan/publishing/all-pages-preview.html",
+  "pages": [
+    {
+      "scroll": 1425,
+      "client": 1440,
+      "scene": "relationships",
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440,
+      "expectedRoute": "relationships",
+      "personButtons": 6,
+      "documentMentionCards": 0,
+      "evidenceDisclaimer": true,
+      "selectionWorking": true
+    },
+    {
+      "scroll": 1425,
+      "client": 1440,
+      "scene": "costumes",
+      "headerTop": 0,
+      "headerHeight": 64,
+      "width": 1440,
+      "expectedRoute": "costumes",
+      "filterCount": 6,
+      "filterSelection": true,
+      "tileCount": 1,
+      "imageObjectFit": "contain",
+      "zoomOpened": true
+    },
+    {
+      "scroll": 390,
+      "client": 390,
+      "scene": "relationships",
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390,
+      "expectedRoute": "relationships",
+      "personButtons": 6,
+      "documentMentionCards": 0,
+      "evidenceDisclaimer": true,
+      "selectionWorking": true
+    },
+    {
+      "scroll": 390,
+      "client": 390,
+      "scene": "costumes",
+      "headerTop": 0,
+      "headerHeight": 60,
+      "width": 390,
+      "expectedRoute": "costumes",
+      "filterCount": 6,
+      "filterSelection": true,
+      "tileCount": 1,
+      "imageObjectFit": "contain",
+      "zoomOpened": true
+    }
+  ],
+  "errors": []
+}

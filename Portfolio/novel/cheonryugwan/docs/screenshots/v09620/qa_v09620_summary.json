@@ -1,0 +1,338 @@
+{
+  "version": "0.9.60.20",
+  "basedOn": "0.9.60.19",
+  "sourceOwnership": {
+    "header": "site-header-canonical-v09607.css",
+    "cinematicMotion": "site-cinematic-v09619.css",
+    "sceneColorsAndGlobalSpacing": "site-layout-effects-v09620.css",
+    "homeAppearance": "home-v0928.css",
+    "readerSpread": "existing reader styles (unchanged)"
+  },
+  "depthLayers": {
+    "L5": "moonlight background",
+    "L4": "waterfall and far landscape",
+    "L3": "mist overlay",
+    "L2": "10 petals desktop, max five mobile",
+    "L1": "real #main interactive content"
+  },
+  "cssAudit": {
+    "foundation-legacy.css": {
+      "selectorRuleCount": 1264,
+      "repeatedExactSelectors": 235,
+      "exampleRepeats": [
+        {
+          "selector": ".top",
+          "occurrences": 8
+        },
+        {
+          "selector": ".hero",
+          "occurrences": 7
+        },
+        {
+          "selector": ".atlas-grid",
+          "occurrences": 7
+        },
+        {
+          "selector": ".world-atlas-layout",
+          "occurrences": 7
+        }
+      ]
+    },
+    "components-legacy.css": {
+      "selectorRuleCount": 591,
+      "repeatedExactSelectors": 100,
+      "exampleRepeats": [
+        {
+          "selector": ".cinema-library-layout",
+          "occurrences": 14
+        },
+        {
+          "selector": ".cinema-book-scene",
+          "occurrences": 13
+        },
+        {
+          "selector": ".reader-bottom",
+          "occurrences": 9
+        },
+        {
+          "selector": ".cinema-library-inner",
+          "occurrences": 9
+        }
+      ]
+    },
+    "layout-canonical.css": {
+      "selectorRuleCount": 60,
+      "repeatedExactSelectors": 14,
+      "exampleRepeats": [
+        {
+          "selector": ".world-page .world-atlas-layout",
+          "occurrences": 3
+        },
+        {
+          "selector": ".world-page .world-atlas-side",
+          "occurrences": 3
+        },
+        {
+          "selector": ".cinema-library-layout",
+          "occurrences": 3
+        },
+        {
+          "selector": ".world-page",
+          "occurrences": 2
+        }
+      ]
+    },
+    "home-v0928.css": {
+      "selectorRuleCount": 236,
+      "repeatedExactSelectors": 45,
+      "exampleRepeats": [
+        {
+          "selector": ".premium-home-v09612 .home-target-crest-stage",
+          "occurrences": 11
+        },
+        {
+          "selector": ".premium-home-v09612 .home-target-route",
+          "occurrences": 9
+        },
+        {
+          "selector": ".premium-home-v09612 .home-target-intro",
+          "occurrences": 8
+        },
+        {
+          "selector": ".premium-home-v09612 .home-target-routes",
+          "occurrences": 8
+        }
+      ]
+    },
+    "site-cinematic-v09619.css": {
+      "selectorRuleCount": 68,
+      "repeatedExactSelectors": 8,
+      "exampleRepeats": [
+        {
+          "selector": "0%,100%",
+          "occurrences": 5
+        },
+        {
+          "selector": "50%",
+          "occurrences": 5
+        },
+        {
+          "selector": ".crg-cinema-petal",
+          "occurrences": 3
+        },
+        {
+          "selector": ".crg-cinema-waterfall",
+          "occurrences": 3
+        }
+      ]
+    },
+    "site-layout-effects-v09620.css": {
+      "selectorRuleCount": 24,
+      "repeatedExactSelectors": 3,
+      "exampleRepeats": [
+        {
+          "selector": ":root",
+          "occurrences": 2
+        },
+        {
+          "selector": "body[data-scene]:not(.reading-mode) .shell > .footer",
+          "occurrences": 2
+        },
+        {
+          "selector": "body[data-scene]:not(.reading-mode) #main > .page:not(.reader-page)",
+          "occurrences": 2
+        }
+      ]
+    }
+  },
+  "hashChecks": [
+    {
+      "file": "archive-moonlit-valley-v09593.webp",
+      "before": "6f5a72abd48905dac8f40d584a11da0ac254e94d443b864eff1719e01ac7ef86",
+      "after": "6f5a72abd48905dac8f40d584a11da0ac254e94d443b864eff1719e01ac7ef86",
+      "unchanged": true
+    },
+    {
+      "file": "archive-moonlit-mobile-v09593.webp",
+      "before": "82d36135a5565ddbc64dc0c06a758676152f20cbd941c0983bfe8b011d73684a",
+      "after": "82d36135a5565ddbc64dc0c06a758676152f20cbd941c0983bfe8b011d73684a",
+      "unchanged": true
+    },
+    {
+      "file": "orthodox-crest.webp",
+      "before": "9ba2c78bf42e9adbda3681bbd5b2fe6c9810ab4f15e1a5ebac68f5f21c6980ae",
+      "after": "9ba2c78bf42e9adbda3681bbd5b2fe6c9810ab4f15e1a5ebac68f5f21c6980ae",
+      "unchanged": true
+    },
+    {
+      "file": "unorthodox-crest.webp",
+      "before": "a19702bad58619f2e996df33b50e37a95cfc9ec577d4e3d8e007cad030bcff21",
+      "after": "a19702bad58619f2e996df33b50e37a95cfc9ec577d4e3d8e007cad030bcff21",
+      "unchanged": true
+    },
+    {
+      "file": "demonic-crest.webp",
+      "before": "240600ed41a9b6b33003dcbc01a222a891daa73cbfad4e5502174baced086b9a",
+      "after": "240600ed41a9b6b33003dcbc01a222a891daa73cbfad4e5502174baced086b9a",
+      "unchanged": true
+    }
+  ],
+  "browserQA": {
+    "1440": {
+      "checks": {
+        "header_1440": true,
+        "overflow_1440": true,
+        "layers_1440": true,
+        "reader_1440": {
+          "mode": "reader",
+          "book": true,
+          "left": "flex",
+          "right": "flex",
+          "atmosphere": "none",
+          "scrollH": 900,
+          "viewport": 900
+        }
+      },
+      "errors": [],
+      "routesVisited": [
+        "home",
+        "novel",
+        "characters",
+        "relationships",
+        "costumes",
+        "world",
+        "canon",
+        "history",
+        "design"
+      ]
+    },
+    "1672": {
+      "checks": {
+        "header_1672": true,
+        "overflow_1672": true,
+        "layers_1672": true
+      },
+      "errors": [],
+      "routesVisited": [
+        "home",
+        "novel",
+        "characters",
+        "relationships",
+        "costumes",
+        "world",
+        "canon",
+        "history",
+        "design"
+      ]
+    },
+    "360": {
+      "checks": {
+        "header_360": true,
+        "overflow_360": true,
+        "layers_360": true
+      },
+      "errors": [],
+      "routesVisited": [
+        "home",
+        "novel",
+        "characters",
+        "world"
+      ]
+    },
+    "390": {
+      "checks": {
+        "header_390": true,
+        "overflow_390": true,
+        "layers_390": true,
+        "reader_390": {
+          "mode": "reader",
+          "book": true,
+          "left": "none",
+          "right": "flex",
+          "atmosphere": "none",
+          "scrollH": 844,
+          "viewport": 844
+        },
+        "nojs_routes": true,
+        "reduced_motion": true
+      },
+      "errors": [],
+      "routesVisited": [
+        "home",
+        "novel",
+        "characters",
+        "relationships",
+        "costumes",
+        "world",
+        "canon",
+        "history",
+        "design"
+      ]
+    },
+    "430": {
+      "checks": {
+        "header_430": true,
+        "overflow_430": true,
+        "layers_430": true
+      },
+      "errors": [],
+      "routesVisited": [
+        "home",
+        "novel",
+        "characters",
+        "world"
+      ]
+    }
+  },
+  "footerBeforeAfter": {
+    "desktop1440": {
+      "novel": {
+        "beforeHeight": 89,
+        "afterHeight": 61.05
+      },
+      "characters": {
+        "beforeHeight": 89,
+        "afterHeight": 61.05
+      },
+      "world": {
+        "beforeHeight": 89,
+        "afterHeight": 61.05
+      },
+      "canon": {
+        "beforeHeight": 89,
+        "afterHeight": 61.05
+      }
+    },
+    "mobile390": {
+      "novel": {
+        "beforeHeight": 67,
+        "afterHeight": 49.5
+      },
+      "characters": {
+        "beforeHeight": 67,
+        "afterHeight": 49.5
+      },
+      "world": {
+        "beforeHeight": 67,
+        "afterHeight": 49.5
+      },
+      "canon": {
+        "beforeHeight": 67,
+        "afterHeight": 49.5
+      }
+    }
+  },
+  "readerScrollTest": {
+    "cls": "parchment-scroll-viewport",
+    "start": 0,
+    "finish": 260,
+    "scrollHeight": 2465,
+    "clientHeight": 667
+  },
+  "notes": [
+    "Original legacy stylesheet repeated selectors remain and require staged review before removal.",
+    "Chrome 5-viewport checks are not a substitute for Safari iOS or performance profiling.",
+    "This update changes spacing/preset ownership only; home/novel/reader-specific visual refinements remain on roadmap.",
+    "Preview contains demo fixture data only, never a substituted production novel manuscript."
+  ]
+}

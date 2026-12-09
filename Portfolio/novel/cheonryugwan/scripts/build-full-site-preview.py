@@ -88,14 +88,16 @@ asset_map={f'assets/{rel}': var_name(rel) for rel in asset_names if register_ass
 # One copy of each large image, shared by CSS and JS through CSS variables.
 var_css=':root{'+''.join(f'{var_name(rel)}:url(\"{data}\");' for rel,data in EMBEDDED.items())+'}'
 html=html.replace('<head>', '<head><style data-source-media-assets>'+var_css+'</style>',1)
-fixture=json.loads((BASE/'publishing/preview-fixture.json').read_text())
-fixture['revision']='SAMPLE-CONTENT-NOT-SYNCED'
-fixture['source']='demo-preview'
+# The preview must contain the SAME v5.193 synchronized source used by the web build.
+fixture=json.loads((BASE/'static/content.json').read_text(encoding='utf8'))
+assert fixture.get('audit',{}).get('academyChapters')==26 and fixture.get('audit',{}).get('diaries')==26
+assert fixture.get('audit',{}).get('sourceVersion')=='v5.193' and fixture.get('syncStatus')!='failed'
+
 
 script='''<script data-preview-bridge="media-and-fixture">
 /* Self-contained media bridge, not a substitute UI renderer. */
 window.__CRG_PREVIEW_DATA__=__FIXTURE__;
-window.__CRG_PREVIEW_ONLY__=true;
+window.__CRG_PREVIEW_ONLY__=true; /* Verified real v5.193 local snapshot, not demo data. */
 const __CRG_MEDIA__=__MEDIA__;
 function __crgLoadMedia(node){
  if(node && node.nodeType===1){
@@ -120,13 +122,13 @@ script=script.replace('__MEDIA__',json.dumps(asset_map,ensure_ascii=False,separa
 actual_js=(BASE/'app.js').read_text(encoding='utf8')
 script+='\n<script data-source-script="app.js">\n'+actual_js.replace('</script','<\\/script')+'\n</script>'
 html=re.sub(r'<script src="app\.js" defer></script>',lambda m:script,html)
-html=html.replace('v0.9.60.18</title>','v0.9.60.18 · 전체 화면 동일 코드 검수</title>')
+html=html.replace('v0.9.60.28</title>','v0.9.60.28 · v5.193 최신 원고 동일 코드 검수</title>')
 html=html.replace('<main id="main"', '<main data-preview-build="same-app-js" id="main"')
 # Generated fallback fragment populated from actual same-app rendered HTML, not a separate template.
 # Build-stage QA injects this fragment after measuring actual app DOM.
 marker='<!-- CRG_RENDERED_NOJS_FALLBACK_INSERTION -->'
 html=html.replace('</main><noscript>', '</main>'+marker+'<noscript>',1)
 OUT.write_text(html,encoding='utf8')
-manifest={'version':'0.9.60.18','source':'index.html + static/assets/*.css + app.js','hashes':{'app.js':hashlib.sha256((BASE/'app.js').read_bytes()).hexdigest(),'index.html':hashlib.sha256(INDEX.read_bytes()).hexdigest()},'styleSources':styles,'mediaCount':len(asset_map),'outputBytes':OUT.stat().st_size,'fixtureItems':len(fixture.get('items',[]))}
+manifest={'version':'0.9.60.28','source':'index.html + static/assets/*.css + app.js','hashes':{'app.js':hashlib.sha256((BASE/'app.js').read_bytes()).hexdigest(),'index.html':hashlib.sha256(INDEX.read_bytes()).hexdigest()},'styleSources':styles,'mediaCount':len(asset_map),'outputBytes':OUT.stat().st_size,'sourceItems':len(fixture.get('items',[])),'sourceVersion':'v5.193','sourceKind':'approved-manuscript' }
 (BASE/'publishing/preview-source-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf8')
-print(json.dumps({'output':str(OUT),'bytes':OUT.stat().st_size,'css':len(styles),'media':len(asset_map),'fixture':len(fixture.get('items',[]))},ensure_ascii=False))
+print(json.dumps({'output':str(OUT),'bytes':OUT.stat().st_size,'css':len(styles),'media':len(asset_map),'realSourceItems':len(fixture.get('items',[]))},ensure_ascii=False))

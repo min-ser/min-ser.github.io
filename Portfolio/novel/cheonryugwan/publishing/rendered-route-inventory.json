@@ -2,6 +2,7 @@
   "routes": [
     "home",
     "novel",
+    "diaries",
     "characters",
     "relationships",
     "costumes",
@@ -14,5 +15,5 @@
     "document"
   ],
   "engine": "Same app.js render() DOM capture; no additional UI implementation",
-  "preview_bytes": 16994357
+  "preview_bytes": 18523541
 }

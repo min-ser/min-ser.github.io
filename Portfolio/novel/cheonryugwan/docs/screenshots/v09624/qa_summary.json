@@ -1,0 +1,206 @@
+{
+  "version": "0.9.60.24",
+  "viewports": [
+    {
+      "width": 1440,
+      "scene": "characters",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0,
+      "cards": 6,
+      "columns": 3,
+      "borderImage": "none",
+      "factions": [
+        "orthodox",
+        "unorthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox"
+      ]
+    },
+    {
+      "width": 1672,
+      "scene": "characters",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0,
+      "cards": 6,
+      "columns": 3,
+      "borderImage": "none",
+      "factions": [
+        "orthodox",
+        "unorthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox"
+      ]
+    },
+    {
+      "width": 360,
+      "scene": "characters",
+      "headerH": 60,
+      "headerY": 0,
+      "overflow": 0,
+      "cards": 6,
+      "columns": 1,
+      "borderImage": "none",
+      "factions": [
+        "orthodox",
+        "unorthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox"
+      ]
+    },
+    {
+      "width": 390,
+      "scene": "characters",
+      "headerH": 60,
+      "headerY": 0,
+      "overflow": 0,
+      "cards": 6,
+      "columns": 1,
+      "borderImage": "none",
+      "factions": [
+        "orthodox",
+        "unorthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox"
+      ]
+    },
+    {
+      "width": 430,
+      "scene": "characters",
+      "headerH": 60,
+      "headerY": 0,
+      "overflow": 0,
+      "cards": 6,
+      "columns": 1,
+      "borderImage": "none",
+      "factions": [
+        "orthodox",
+        "unorthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox",
+        "orthodox"
+      ]
+    }
+  ],
+  "routes": {
+    "home": {
+      "scene": "home",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "novel": {
+      "scene": "novel",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "characters": {
+      "scene": "characters",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "relationships": {
+      "scene": "relationships",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "costumes": {
+      "scene": "costumes",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "world": {
+      "scene": "world",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "canon": {
+      "scene": "canon",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "history": {
+      "scene": "history",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    },
+    "design": {
+      "scene": "design",
+      "headerH": 64,
+      "headerY": 0,
+      "overflow": 0
+    }
+  },
+  "profiles": [
+    {
+      "width": 1440,
+      "scene": "character-profile",
+      "profile": true,
+      "faction": "orthodox",
+      "bg": "radial-gradient(57% 22% at 100% 2%, rgba(225, 184, 119, 0.08), rgba(0, 0, 0, 0) 88%), line",
+      "frameImg": true,
+      "headerH": 64,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "scene": "character-profile",
+      "profile": true,
+      "faction": "orthodox",
+      "bg": "radial-gradient(57% 22% at 100% 2%, rgba(225, 184, 119, 0.08), rgba(0, 0, 0, 0) 88%), line",
+      "frameImg": true,
+      "headerH": 60,
+      "overflow": 0
+    }
+  ],
+  "reader": {
+    "pc": {
+      "scene": "reader",
+      "exists": 1
+    },
+    "mobile": {
+      "scene": "reader",
+      "parchment": 0
+    }
+  },
+  "errors": [],
+  "reducedMotion": {
+    "frameAnimation": "none"
+  },
+  "noJS": {
+    "screens": 12,
+    "links": 7
+  },
+  "mediaUnchanged": 39,
+  "mediaChanged": [],
+  "staticTestPass": true,
+  "integrationPass": true,
+  "viewportPass": true,
+  "browserAnimationLowFPS": "not-tested",
+  "iPhoneSafari": "not-tested",
+  "novelProductionSync": "not-tested",
+  "mobileParchmentMeasured": {
+    "scene": "reader",
+    "viewport": true,
+    "height": 2465,
+    "client": 667,
+    "afterScrollTop": 260
+  }
+}

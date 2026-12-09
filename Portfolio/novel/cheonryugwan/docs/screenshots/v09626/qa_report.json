@@ -1,0 +1,120 @@
+{
+  "version": "0.9.60.26",
+  "scope": "World Atlas / Martial Arts / Canon folio",
+  "source": "v0.9.60.25 source ZIP",
+  "source_image_assets_preserved": {
+    "count": 39,
+    "sha256_changed": []
+  },
+  "static_checks": {
+    "npm_check": true,
+    "npm_integration": true,
+    "new_scope_test": true
+  },
+  "browser_mode": "Playwright Chromium page.set_content of same-source standalone HTML",
+  "viewports": [
+    {
+      "width": 320,
+      "routes": 9,
+      "scenes_ok": true,
+      "header_heights": [
+        60
+      ],
+      "header_y": [
+        0
+      ],
+      "max_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 360,
+      "routes": 9,
+      "scenes_ok": true,
+      "header_heights": [
+        60
+      ],
+      "header_y": [
+        0
+      ],
+      "max_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 390,
+      "routes": 9,
+      "scenes_ok": true,
+      "header_heights": [
+        60
+      ],
+      "header_y": [
+        0
+      ],
+      "max_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 430,
+      "routes": 9,
+      "scenes_ok": true,
+      "header_heights": [
+        60
+      ],
+      "header_y": [
+        0
+      ],
+      "max_overflow": 0,
+      "js_errors": []
+    },
+    {
+      "width": 1440,
+      "routes": 9,
+      "scenes_ok": true,
+      "header_heights": [
+        64
+      ],
+      "header_y": [
+        0
+      ],
+      "max_overflow": 0,
+      "js_errors": []
+    }
+  ],
+  "interactive": {
+    "world_orthodox": true,
+    "martial_cards": 6,
+    "world_search_text": "무학",
+    "world_reset": true,
+    "canon_cards": 10,
+    "canon_search_text": "세계",
+    "document_open": true,
+    "canon_return_scroll": {
+      "before": 595,
+      "after": 400
+    },
+    "errors": []
+  },
+  "nojs_and_motion": {
+    "no_js_routes": 12,
+    "no_js_world_anchor": 1,
+    "no_js_world_target": 1,
+    "reduced_motion": {
+      "hero": "none",
+      "mist": "none",
+      "readerParticleHidden": true
+    }
+  },
+  "document_outline": {
+    "links": 1,
+    "target_found": true,
+    "reader_animation_overlay_display": "none"
+  },
+  "unverified": [
+    "actual iPhone Safari and ChatGPT iOS file viewer",
+    "physical low-power device FPS",
+    "live NOVEL source sync",
+    "GitHub Actions Pages deploy",
+    "user design approval",
+    ".25 canon relationships provenance"
+  ],
+  "manual_design_status": "official atlas visual reference compared; differences remain and final user approval outstanding"
+}

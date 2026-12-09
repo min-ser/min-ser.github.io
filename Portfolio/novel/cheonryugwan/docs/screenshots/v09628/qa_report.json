@@ -1,0 +1,1159 @@
+{
+  "version": "0.9.60.28",
+  "scope": "Chromium headless / same-code preview / demo fixture, not operating NOVEL",
+  "widths": [
+    360,
+    390,
+    430,
+    768,
+    820,
+    1024,
+    1440,
+    1672,
+    1920,
+    2560
+  ],
+  "routes": [
+    "home",
+    "novel",
+    "characters",
+    "relationships",
+    "costumes",
+    "world",
+    "canon",
+    "history",
+    "design"
+  ],
+  "checks": [
+    {
+      "name": "10 widths × 9 routes: no horizontal overflow, stable header",
+      "pass": true,
+      "details": {
+        "tested": 90,
+        "failed": []
+      }
+    },
+    {
+      "name": "JS runtime pageerror=0",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "standard mobile ambient animation reduction",
+      "pass": true,
+      "details": {
+        "scene": "home",
+        "width": 390,
+        "overflow": 0,
+        "headerHeight": 60,
+        "headerTop": 0,
+        "runningAnimations": 16,
+        "motion": "on",
+        "performance": "standard"
+      }
+    },
+    {
+      "name": "real mobile menu opens and navigates",
+      "pass": true,
+      "details": {
+        "menuExpanded": "true"
+      }
+    },
+    {
+      "name": "mobile parchment scroll stays functional",
+      "pass": true,
+      "details": {
+        "exists": true,
+        "height": 667,
+        "scrollHeight": 2465,
+        "scrollTop": 220,
+        "hasBook": true
+      }
+    },
+    {
+      "name": "reader motion OFF disables all site animations",
+      "pass": true,
+      "details": {
+        "scene": "reader",
+        "width": 390,
+        "overflow": 0,
+        "headerHeight": 60,
+        "headerTop": 0,
+        "runningAnimations": 0,
+        "motion": "off",
+        "performance": "standard",
+        "animations": []
+      }
+    },
+    {
+      "name": "keyboard focus outline style implemented",
+      "pass": true,
+      "details": {
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "desktop left/right 2-page reader intact",
+      "pass": true,
+      "details": {
+        "left": "flex",
+        "right": "flex",
+        "h": 64
+      }
+    },
+    {
+      "name": "simulated 2GB low-power profile",
+      "pass": true,
+      "details": {
+        "low": {
+          "scene": "home",
+          "width": 390,
+          "overflow": 0,
+          "headerHeight": 60,
+          "headerTop": 0,
+          "runningAnimations": 4,
+          "motion": "on",
+          "performance": "low"
+        },
+        "standard": {
+          "scene": "home",
+          "width": 390,
+          "overflow": 0,
+          "headerHeight": 60,
+          "headerTop": 0,
+          "runningAnimations": 16,
+          "motion": "on",
+          "performance": "standard"
+        }
+      }
+    },
+    {
+      "name": "OS reduced-motion stops decorative motion",
+      "pass": true,
+      "details": {
+        "scene": "home",
+        "width": 390,
+        "overflow": 0,
+        "headerHeight": 60,
+        "headerTop": 0,
+        "runningAnimations": 0,
+        "motion": "on",
+        "performance": "standard"
+      }
+    },
+    {
+      "name": "no-JS 12 same-renderer route snapshots",
+      "pass": true,
+      "details": {
+        "count": 12
+      }
+    }
+  ],
+  "errors": [],
+  "notVerified": [
+    "physical iPhone Safari",
+    "ChatGPT iOS HTML viewer",
+    "physical low-end GPU/FPS",
+    "GitHub Actions/Pages",
+    "operating NOVEL synchronization"
+  ],
+  "routeMatrix": [
+    {
+      "scene": "home",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 10,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 6,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 360,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 14,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 10,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 6,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 390,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 14,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 10,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 6,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 430,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 5,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 34,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 18,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 768,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 34,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 18,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 820,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 34,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 18,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 1024,
+      "overflow": 0,
+      "headerHeight": 60,
+      "headerTop": 0,
+      "runningAnimations": 13,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 41,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 26,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 24,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 1440,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 40,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 19,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 1672,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 40,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 19,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 1920,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "home",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 40,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "novel",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 21,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "characters",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "relationships",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "costumes",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "world",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 19,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "canon",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "history",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    },
+    {
+      "scene": "design",
+      "width": 2560,
+      "overflow": 0,
+      "headerHeight": 64,
+      "headerTop": 0,
+      "runningAnimations": 16,
+      "motion": "on",
+      "performance": "standard",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "totalChecks": 11,
+    "passed": 11,
+    "failed": 0,
+    "matrixCount": 90
+  }
+}

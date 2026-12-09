@@ -1,0 +1,162 @@
+{
+  "version": "0.9.60.22",
+  "basis": "v0.9.60.21_CINEMATIC_FINAL.zip",
+  "implementation": "novel library only; shared app.js unchanged",
+  "check": "npm run check PASS",
+  "integration": "npm run test:integration PASS",
+  "viewport": "npm run test:viewport PASS",
+  "desktop1440": {
+    "layout": {
+      "scene": "novel",
+      "doc": 1425,
+      "win": 1440,
+      "headerY": 0,
+      "headerH": 64,
+      "bookVisible": true,
+      "columns": "288.672px 517.734px 288.688px",
+      "readButton": true,
+      "glowAnim": "crg22-library-fog"
+    },
+    "reader": {
+      "scene": "reader",
+      "spread": true,
+      "parchment": true,
+      "novelElements": 0
+    },
+    "all_routes": {
+      "home": {
+        "scene": "home",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "novel": {
+        "scene": "novel",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "characters": {
+        "scene": "characters",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "relationships": {
+        "scene": "relationships",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "costumes": {
+        "scene": "costumes",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "world": {
+        "scene": "world",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "canon": {
+        "scene": "canon",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "history": {
+        "scene": "history",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      },
+      "design": {
+        "scene": "design",
+        "headerY": 0,
+        "headerH": 64,
+        "overscroll": 0
+      }
+    }
+  },
+  "mobile390": {
+    "layout": {
+      "scene": "novel",
+      "doc": 390,
+      "win": 390,
+      "headerY": 0,
+      "headerH": 60,
+      "bookVisible": true,
+      "columns": "minmax(0px, 1fr) minmax(0px, 1fr)",
+      "readButton": true,
+      "glowAnim": "crg22-library-fog"
+    },
+    "reader": {
+      "scene": "reader",
+      "spread": true,
+      "parchment": true,
+      "novelElements": 0,
+      "scroll": {
+        "before": 0,
+        "after": 240,
+        "scrollH": 2465,
+        "clientH": 667
+      }
+    }
+  },
+  "mobile320_430": {
+    "320": {
+      "scene": "novel",
+      "overflow": 0,
+      "panelCount": 2,
+      "hasBook": true
+    },
+    "360": {
+      "scene": "novel",
+      "overflow": 0,
+      "panelCount": 2,
+      "hasBook": true
+    },
+    "390": {
+      "scene": "novel",
+      "overflow": 0,
+      "panelCount": 2,
+      "hasBook": true
+    },
+    "430": {
+      "scene": "novel",
+      "overflow": 0,
+      "panelCount": 2,
+      "hasBook": true
+    }
+  },
+  "jsDisabledViews": 12,
+  "noJSLabels": [
+    "홈 · 동일 앱 렌더링 검수",
+    "소설 · 동일 앱 렌더링 검수",
+    "캐릭터 설정 · 동일 앱 렌더링 검수",
+    "관계·감정 · 동일 앱 렌더링 검수",
+    "의상·일러스트 · 동일 앱 렌더링 검수",
+    "세계관·무학 · 동일 앱 렌더링 검수",
+    "통합 설정집 · 동일 앱 렌더링 검수",
+    "개정 기록 · 동일 앱 렌더링 검수",
+    "디자인 시안 · 동일 앱 렌더링 검수",
+    "원고 읽기 · 동일 앱 렌더링 검수",
+    "인물 상세 · 동일 앱 렌더링 검수",
+    "설정 문서 · 동일 앱 렌더링 검수"
+  ],
+  "reducedMotion": "crg22-library-glow::before animationName none",
+  "originalImageAssetsSHA256": "39/39 unchanged from .21",
+  "browserErrors": [],
+  "unverified": [
+    "actual iPhone Safari",
+    "iOS ChatGPT file preview",
+    "live GitHub Pages deploy",
+    "NOVEL private manuscript sync",
+    "low-end device FPS",
+    "user design approval"
+  ],
+  "progressPercent": 37,
+  "remainingPercent": 63
+}

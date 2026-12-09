@@ -1,0 +1,136 @@
+{
+  "release": "0.9.60.21",
+  "base": "0.9.60.21_MOBILE_REFINED",
+  "test_method": "Chromium headless Playwright set_content on same-code inlined full preview (file and localhost network blocked).",
+  "viewport_checks": {
+    "320": {
+      "sw": 320,
+      "iw": 320,
+      "hh": 60,
+      "sh": 320
+    },
+    "360": {
+      "scene": "home",
+      "sw": 360,
+      "iw": 360,
+      "header": [
+        0,
+        60,
+        358
+      ],
+      "layers": 6,
+      "cloudAnimation": "crg21-cloud-far",
+      "aura": "crg21-crest-aura"
+    },
+    "375": {
+      "sw": 375,
+      "iw": 375,
+      "hh": 60,
+      "sh": 375
+    },
+    "390": {
+      "scene": "home",
+      "sw": 390,
+      "iw": 390,
+      "header": [
+        0,
+        60,
+        388
+      ],
+      "layers": 6,
+      "cloudAnimation": "crg21-cloud-far",
+      "aura": "crg21-crest-aura"
+    },
+    "430": {
+      "sw": 430,
+      "iw": 430,
+      "hh": 60,
+      "sh": 430
+    },
+    "1672": {
+      "scene": "home",
+      "sw": 1657,
+      "iw": 1672,
+      "header": [
+        0,
+        64,
+        1655
+      ],
+      "layers": 6,
+      "cloudAnimation": "crg21-cloud-far",
+      "aura": "crg21-crest-aura"
+    }
+  },
+  "route_checks": {
+    "desktop_1672": [
+      "novel",
+      "characters",
+      "relationships",
+      "costumes",
+      "world",
+      "canon",
+      "history",
+      "design",
+      "home"
+    ],
+    "mobile_390": [
+      "novel",
+      "characters",
+      "relationships",
+      "costumes",
+      "world",
+      "canon",
+      "history",
+      "design",
+      "home"
+    ],
+    "mobile_360": [
+      "novel",
+      "characters",
+      "relationships",
+      "costumes",
+      "world",
+      "canon",
+      "history",
+      "design",
+      "home"
+    ]
+  },
+  "header_unchanged": true,
+  "nojs_fallback_routes": 12,
+  "cloud_motion_transform_t0": "matrix(1, 0, 0, 1, -15.7139, -1.04258e-06)",
+  "cloud_motion_transform_t900ms": "matrix(1, 0, 0, 1, -15.6366, -0.00354196)",
+  "reduced_motion_cloud": "none",
+  "reduced_motion_crest_aura": "none",
+  "mobile_parchment_scroll": {
+    "scrollHeight": 2465,
+    "clientHeight": 667,
+    "scrollTop_set": 240
+  },
+  "desktop_book_spread": "verified visually with actual Chromium screenshot",
+  "original_asset_hash_unchanged": {
+    "orthodox-crest.webp": true,
+    "unorthodox-crest.webp": true,
+    "demonic-crest.webp": true,
+    "archive-moonlit-valley-v09593.webp": true,
+    "archive-moonlit-mobile-v09593.webp": true
+  },
+  "js_errors": {
+    "360": 0,
+    "390": 0,
+    "1672": 0
+  },
+  "source_version": "0.9.60.21",
+  "unverified": [
+    "Physical iPhone Safari and ChatGPT iOS file viewer",
+    "Real device FPS",
+    "NOVEL private repository operations",
+    "GitHub Actions and Pages deployment",
+    "User approval"
+  ],
+  "images": {
+    "before_pc": "CHEONRYUGWAN_v09621_FINAL_BEFORE_AFTER_PC.png",
+    "before_mobile": "CHEONRYUGWAN_v09621_FINAL_BEFORE_AFTER_MOBILE.png",
+    "target_pc": "CHEONRYUGWAN_v09621_TARGET_VS_ACTUAL.png"
+  }
+}

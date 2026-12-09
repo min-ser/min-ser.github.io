@@ -1,0 +1,30 @@
+{
+  "home_initial": {
+    "petal": "matrix(-0.59637, 0.781484, -0.781484, -0.59637, 27.1738, 238.044)",
+    "mist": "matrix(1, 0, 0, 1, -22.1944, -0.000647195)",
+    "leafAnimation": "crg-cine-petal-drift"
+  },
+  "home_later": {
+    "petal": "matrix(-0.727826, 0.634814, -0.634814, -0.727826, 22.2588, 266.604)",
+    "mist": "matrix(1, 0, 0, 1, -21.7421, -0.0687797)"
+  },
+  "reader_pc": {
+    "scene": "reader",
+    "ambience": "none",
+    "openBook": true,
+    "headerY": 0
+  },
+  "reader_mobile": {
+    "scene": "reader",
+    "body": "reading-mode",
+    "hasParchment": false,
+    "hasOverflow": false,
+    "headerY": 0
+  },
+  "nojs": {
+    "hash": "#characters",
+    "shown": "block",
+    "hidden": "none",
+    "count": 12
+  }
+}

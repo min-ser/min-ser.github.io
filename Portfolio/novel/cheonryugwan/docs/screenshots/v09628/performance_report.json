@@ -1,0 +1,37 @@
+{
+  "version": "0.9.60.28",
+  "samples": [
+    {
+      "source": "v0.9.60.27 baseline",
+      "runningAnimations": 24,
+      "rafHeadlessMs": {
+        "avg": 16.67,
+        "p95": 16.8,
+        "samples": 60
+      },
+      "cdpIdle800ms": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 48,
+        "TaskDuration": 0.079239,
+        "ScriptDuration": 0
+      },
+      "disclaimer": "headless Chromium diagnostic; not real-device FPS"
+    },
+    {
+      "source": "v0.9.60.28 optimized",
+      "runningAnimations": 13,
+      "rafHeadlessMs": {
+        "avg": 16.67,
+        "p95": 16.8,
+        "samples": 60
+      },
+      "cdpIdle800ms": {
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0,
+        "TaskDuration": 0.001417,
+        "ScriptDuration": 0
+      },
+      "disclaimer": "headless Chromium diagnostic; not real-device FPS"
+    }
+  ]
+}
